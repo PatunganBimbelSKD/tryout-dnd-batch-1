@@ -52,6 +52,51 @@
   const ATTEMPT_KEY = 'patungan-skd-attempt-v2';
   const LEGACY_ATTEMPT_KEY = 'patungan-skd-attempt-v1';
   const HISTORY_KEY = 'patungan-skd-history-v1';
+  const ACTIVE_PKG_KEY = 'patungan-skd-active-pkg-v1';
+  const PACKAGES = [
+    {
+      id: 'pretest',
+      shortLabel: 'PAKET 1 · PRETEST',
+      title: 'PRETEST SKD CPNS 2026 BATCH 1',
+      subtitle: 'Paket Pretest awal (tidak diubah) · 110 soal TWK, TIU, TKP',
+      badge: 'Paket 1',
+      isNew: false,
+      dataSrc: './data.js',
+      answerSrc: './answer-data.js',
+      qVar: 'SKD_QUESTIONS',
+      vVar: 'SKD_VISUALS',
+      aVar: 'SKD_ANSWER_DATA',
+      attemptKey: 'patungan-skd-attempt-v2',
+      legacyAttemptKey: 'patungan-skd-attempt-v1',
+      historyKey: 'patungan-skd-history-v1'
+    },
+    {
+      id: 'to2',
+      shortLabel: 'PAKET 2 · TRY OUT 2',
+      title: 'TRY OUT 2 SKD CPNS 2026 BATCH 1',
+      subtitle: '110 soal lengkap terbaru + 7 gambar Figural asli PDF & pembahasan',
+      badge: 'BARU',
+      isNew: true,
+      dataSrc: './to2-data.js',
+      answerSrc: './to2-answer-data.js',
+      qVar: 'SKD_TO2_QUESTIONS',
+      vVar: 'SKD_TO2_VISUALS',
+      aVar: 'SKD_TO2_ANSWER_DATA',
+      attemptKey: 'patungan-skd-to2-attempt-v1',
+      legacyAttemptKey: null,
+      historyKey: 'patungan-skd-to2-history-v1'
+    }
+  ];
+  const loadedPackages = new Set();
+  let activePackageId = (() => {
+    try {
+      const saved = localStorage.getItem(ACTIVE_PKG_KEY);
+      return PACKAGES.some(p => p.id === saved) ? saved : 'pretest';
+    } catch (_) { return 'pretest'; }
+  })();
+  function getActivePkg(id = activePackageId) {
+    return PACKAGES.find(p => p.id === id) || PACKAGES[0];
+  }
   const app = document.getElementById('app');
   let timerHandle = null;
   let toastHandle = null;
@@ -75,44 +120,48 @@
     return encodeURIComponent(normalizeParticipant(name) || 'peserta');
   }
 
-  function participantAttemptKey(name = session?.name || 'peserta') {
-    return `${ATTEMPT_KEY}:${participantKey(name)}`;
+  function participantAttemptKey(name = session?.name || 'peserta', pkgId = activePackageId) {
+    const pkg = getActivePkg(pkgId);
+    return `${pkg.attemptKey}:${participantKey(name)}`;
   }
 
-  function loadParticipantAttempt(name) {
-    let saved = readStore(participantAttemptKey(name));
-    if (!saved) {
-      const legacy = readStore(LEGACY_ATTEMPT_KEY);
+  function loadParticipantAttempt(name, pkgId = activePackageId) {
+    const pkg = getActivePkg(pkgId);
+    let saved = readStore(participantAttemptKey(name, pkgId));
+    if (!saved && pkg.legacyAttemptKey) {
+      const legacy = readStore(pkg.legacyAttemptKey);
       if (legacy) {
         saved = legacy;
-        writeStore(participantAttemptKey(name), legacy);
-        removeStore(LEGACY_ATTEMPT_KEY);
+        writeStore(participantAttemptKey(name, pkgId), legacy);
+        removeStore(pkg.legacyAttemptKey);
       }
     }
     return saved;
   }
 
-  function getParticipantHistory(name = session?.name || 'peserta') {
-    const all = readStore(HISTORY_KEY) || {};
+  function getParticipantHistory(name = session?.name || 'peserta', pkgId = activePackageId) {
+    const pkg = getActivePkg(pkgId);
+    const all = readStore(pkg.historyKey) || {};
     const history = all[participantKey(name)];
     if (!Array.isArray(history)) return [];
     let changed = false;
     const upgraded = history.map(record => {
-      if (record && record.answers && record.score == null && Object.keys(ANSWERS).length === QUESTIONS.length) {
+      if (pkgId === activePackageId && record && record.answers && record.score == null && Object.keys(ANSWERS).length === QUESTIONS.length) {
         const scored = calculateScores(record.answers);
         changed = true;
         return { ...record, score: scored.totalScore, scoreBreakdown: scored, scoringStatus: 'scored' };
       }
       return record;
     });
-    if (changed) { all[participantKey(name)] = upgraded; writeStore(HISTORY_KEY, all); }
+    if (changed) { all[participantKey(name)] = upgraded; writeStore(pkg.historyKey, all); }
     return upgraded;
   }
 
-  function saveParticipantHistory(history, name = session?.name || 'peserta') {
-    const all = readStore(HISTORY_KEY) || {};
+  function saveParticipantHistory(history, name = session?.name || 'peserta', pkgId = activePackageId) {
+    const pkg = getActivePkg(pkgId);
+    const all = readStore(pkg.historyKey) || {};
     all[participantKey(name)] = history;
-    writeStore(HISTORY_KEY, all);
+    writeStore(pkg.historyKey, all);
   }
 
   function escapeHTML(value) {
@@ -156,7 +205,7 @@
   function loadProtectedScript(src) {
     return new Promise((resolve, reject) => {
       const script = document.createElement('script');
-      script.src = `${new URL(src, document.baseURI).href}?v=4.1.0&t=${Date.now()}`;
+      script.src = `${new URL(src, document.baseURI).href}?v=5.0.0&t=${Date.now()}`;
       script.async = true;
       script.dataset.protectedData = 'true';
       script.onload = () => resolve();
@@ -165,12 +214,17 @@
     });
   }
 
-  async function loadProtectedData() {
-    if (protectedDataLoaded && QUESTIONS.length === 110 && Object.keys(ANSWERS).length === 110) return;
-    await Promise.all([loadProtectedScript('./data.js'), loadProtectedScript('./answer-data.js')]);
-    QUESTIONS = window.SKD_QUESTIONS || [];
-    VISUALS = window.SKD_VISUALS || {};
-    ANSWER_DATA = window.SKD_ANSWER_DATA || { metadata: {}, answers: [] };
+  async function loadProtectedData(pkgId = activePackageId) {
+    const pkg = getActivePkg(pkgId);
+    activePackageId = pkg.id;
+    try { localStorage.setItem(ACTIVE_PKG_KEY, pkg.id); } catch (_) {}
+    if (!loadedPackages.has(pkg.id) || !Array.isArray(window[pkg.qVar]) || !window[pkg.aVar]) {
+      await Promise.all([loadProtectedScript(pkg.dataSrc), loadProtectedScript(pkg.answerSrc)]);
+      loadedPackages.add(pkg.id);
+    }
+    QUESTIONS = window[pkg.qVar] || [];
+    VISUALS = window[pkg.vVar] || {};
+    ANSWER_DATA = window[pkg.aVar] || { metadata: {}, answers: [] };
     ANSWERS = Object.fromEntries((ANSWER_DATA.answers || []).map(item => [item.id, item]));
     SECTION_META = ANSWER_DATA.metadata?.sections || SECTION_META;
     TOTAL_MAX_SCORE = ANSWER_DATA.metadata?.maxScore || 550;
@@ -192,10 +246,22 @@
     ];
     TOTAL_MAX_SCORE = 550;
     protectedDataLoaded = false;
-    delete window.SKD_QUESTIONS;
-    delete window.SKD_VISUALS;
-    delete window.SKD_ANSWER_DATA;
+    loadedPackages.clear();
+    PACKAGES.forEach(p => { delete window[p.qVar]; delete window[p.vVar]; delete window[p.aVar]; });
     document.querySelectorAll('script[data-protected-data="true"]').forEach(node => node.remove());
+  }
+
+  async function switchPackage(pkgId) {
+    if (pkgId === activePackageId && protectedDataLoaded) return;
+    try {
+      await loadProtectedData(pkgId);
+      attempt = session?.name ? loadParticipantAttempt(session.name, pkgId) : null;
+      reviewMode = false;
+      renderWelcome();
+      showToast(`Beralih ke ${getActivePkg(pkgId).title}`);
+    } catch (_) {
+      showToast('Gagal memuat paket tryout.');
+    }
   }
 
   async function logout() {
@@ -442,15 +508,45 @@
           </header>
           <div class="dashboard-hero">
             <div class="dashboard-hero-copy">
-              <div class="eyebrow"><span class="live-dot"></span> BONUS SKD CPNS 2026 · BATCH 1</div>
+              <div class="eyebrow"><span class="live-dot"></span> ${escapeHTML(getActivePkg().shortLabel)} · BATCH 1</div>
               <h1>Selamat datang,<br><span>${escapeHTML(session?.name || 'Peserta')}.</span></h1>
               <p>Bangun kesiapanmu selangkah demi selangkah. Setiap sesi latihan tersimpan agar perkembanganmu bisa dipantau.</p>
-              <button class="primary-btn dashboard-start" id="start-btn">${activeAttempt ? 'Lanjutkan Tryout' : 'Mulai Tryout'} <span aria-hidden="true">→</span></button>
+              <button class="primary-btn dashboard-start" id="start-btn">${activeAttempt ? 'Lanjutkan ' + (activePackageId === 'to2' ? 'Try Out 2' : 'Pretest') : 'Mulai ' + (activePackageId === 'to2' ? 'Try Out 2' : 'Pretest')} <span aria-hidden="true">→</span></button>
               ${activeAttempt ? '<div class="resume-hint">Ada sesi yang belum selesai. Lanjutkan dari soal terakhir.</div>' : ''}
             </div>
             <div class="hero-emblem" aria-hidden="true"><div class="emblem-ring"><div class="emblem-core"><span>SKD</span><small>CPNS 2026</small></div></div><div class="emblem-spark spark-a">✦</div><div class="emblem-spark spark-b">✧</div></div>
             <div class="hero-footnote"><span>110 SOAL</span><i></i><span>100 MENIT</span><i></i><span>TWK · TIU · TKP</span></div>
           </div>
+          <section class="pkg-switcher-section" aria-label="Pilih Paket Tryout">
+            <div class="pkg-switcher-head">
+              <div><span class="panel-kicker">PILIH PAKET TRYOUT</span><h2>Daftar Paket SKD CPNS 2026 Batch 1</h2></div>
+              <span class="panel-tag">${PACKAGES.length} Paket Tersedia</span>
+            </div>
+            <div class="pkg-grid">
+              ${PACKAGES.map(pkg => {
+                const isActive = pkg.id === activePackageId;
+                const pAttempt = loadParticipantAttempt(session?.name, pkg.id);
+                const pHist = getParticipantHistory(session?.name, pkg.id);
+                const pAns = pAttempt && !pAttempt.finished ? Object.keys(pAttempt.answers || {}).length : 0;
+                const pBest = pHist.length ? Math.max(...pHist.map(h => Number(h.score) || 0)) : null;
+                const statusText = pAttempt && !pAttempt.finished
+                  ? `Sedang dikerjakan · ${pAns}/110 soal`
+                  : (pBest != null ? `Skor terbaik ${pBest}/550 (${pHist.length}x)` : 'Belum dikerjakan');
+                return `<button type="button" class="pkg-card ${isActive ? 'is-active' : ''}" data-pkg-id="${pkg.id}">
+                  <div class="pkg-card-top">
+                    <span class="pkg-kicker">${pkg.shortLabel}</span>
+                    <span class="pkg-badge ${pkg.isNew ? 'is-new' : ''}">${isActive ? '✓ Aktif' : pkg.badge}</span>
+                  </div>
+                  <h3>${pkg.title}</h3>
+                  <p>${pkg.subtitle}</p>
+                  <div class="pkg-card-foot">
+                    <span>${statusText}</span>
+                    <b>${isActive ? 'Terpilih' : 'Pilih Paket →'}</b>
+                  </div>
+                </button>`;
+              }).join('')}
+            </div>
+          </section>
           <div class="dashboard-metrics">
             <article class="dashboard-metric"><div class="metric-icon metric-blue">▤</div><div><small>Total percobaan</small><strong>${history.length}</strong><span>Sesi tersimpan</span></div></article>
             <article class="dashboard-metric"><div class="metric-icon metric-gold">↗</div><div><small>Rata-rata nilai</small><strong>${history.length ? averageScore : '—'}</strong><span>Dari ${TOTAL_MAX_SCORE} poin</span></div></article>
@@ -482,6 +578,9 @@
         </section>
       </main>`;
 
+    document.querySelectorAll('.pkg-card[data-pkg-id]').forEach(btn => {
+      btn.addEventListener('click', () => { void switchPackage(btn.dataset.pkgId); });
+    });
     document.getElementById('logout-btn').addEventListener('click', () => { void logout(); });
     document.getElementById('history-btn')?.addEventListener('click', renderHistory);
     document.getElementById('history-btn-bottom')?.addEventListener('click', renderHistory);
@@ -701,7 +800,7 @@
         <div class="test-wrap">
           <section class="test-overview">
             <div class="overview-line">
-              <div class="overview-title"><small>TRYOUT</small><h1>PRETEST SKD CPNS 2026 BATCH 1</h1></div>
+              <div class="overview-title"><small>${escapeHTML(getActivePkg().shortLabel)}</small><h1>${escapeHTML(getActivePkg().title)}</h1></div>
               <div class="timer-pill ${!reviewMode && remaining <= 600 ? 'warning' : ''}" id="timer-pill">◷ <span id="timer-value">${timerText}</span></div>
             </div>
             <div class="progress-line"><span>Soal ${q.id} / ${QUESTIONS.length}</span><span>${answered} dijawab · ${QUESTIONS.length - answered} kosong</span></div>
@@ -911,6 +1010,7 @@
     saveAttempt();
     reviewMode = false;
     renderResult();
+    launchConfetti();
   }
 
   function sectionStats() {
@@ -974,7 +1074,7 @@
         <section class="result-card result-card-v3">
           <div class="result-banner ${result.passed ? 'result-banner-passed' : 'result-banner-failed'}">
             <small>PATUNGAN BIMBEL SKD · BONUS BATCH 1</small>
-            <div class="result-banner-row"><div><span class="result-verdict">${result.passed ? '✓ LULUS PASSING GRADE' : '! BELUM LULUS PASSING GRADE'}</span><h1>Tryout selesai.</h1><p>Terima kasih, ${escapeHTML(session?.name || 'Peserta')}. Berikut evaluasi PRETEST SKD CPNS 2026 BATCH 1.</p></div><div class="total-score-ring"><strong>${result.totalScore}</strong><span>DARI ${TOTAL_MAX_SCORE}</span></div></div>
+            <div class="result-banner-row"><div><span class="result-verdict">${result.passed ? '✓ LULUS PASSING GRADE' : '! BELUM LULUS PASSING GRADE'}</span><h1>Tryout selesai.</h1><p>Terima kasih, ${escapeHTML(session?.name || 'Peserta')}. Berikut evaluasi ${escapeHTML(getActivePkg().title)}.</p></div><div class="total-score-ring"><strong>${result.totalScore}</strong><span>DARI ${TOTAL_MAX_SCORE}</span></div></div>
           </div>
           <div class="result-body result-body-v3">
             <div class="result-metrics result-metrics-v3">
@@ -991,6 +1091,7 @@
             <div class="result-actions result-actions-v3">
               <button class="primary-btn" id="review-btn">✦ Lihat kunci & pembahasan</button>
               <button class="secondary-btn" id="print-result-btn">Cetak / Simpan PDF</button>
+              <button class="secondary-btn" id="home-result-btn">← Pilih Paket / Beranda</button>
               <button class="secondary-btn" id="history-result-btn">Riwayat nilai</button>
               <button class="secondary-btn" id="restart-btn">Ulangi tryout</button>
               <button class="secondary-btn" id="logout-btn">Keluar</button>
@@ -1006,6 +1107,7 @@
       renderTest();
     });
     document.getElementById('print-result-btn')?.addEventListener('click', () => window.print());
+    document.getElementById('home-result-btn')?.addEventListener('click', () => { reviewMode = false; renderWelcome(); });
     document.getElementById('history-result-btn')?.addEventListener('click', renderHistory);
     document.getElementById('restart-btn').addEventListener('click', () => {
       const modal = document.createElement('div');
@@ -1060,5 +1162,104 @@
   }
 
   window.addEventListener('pagehide', () => { if (attempt && !attempt.finished) saveAttempt(); });
+
+  /* Lightbox Zoom for Figural Images */
+  document.addEventListener('click', (e) => {
+    const img = e.target.closest('img.figure-img[data-zoomable="true"]');
+    if (img) {
+      const overlay = document.createElement('div');
+      overlay.className = 'fig-lightbox';
+      overlay.innerHTML = `<img src="${img.src}" alt="${escapeHTML(img.alt || 'Gambar Soal')}"><span>Ketuk di mana saja untuk menutup</span>`;
+      overlay.addEventListener('click', () => overlay.remove());
+      document.body.appendChild(overlay);
+    }
+  });
+
+  /* Ambient Motion Graphic Backdrop (Canvas Particles) */
+  (function initMotionBackdrop() {
+    const canvas = document.getElementById('motion-bg-canvas');
+    if (!canvas) return;
+    const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduced) return;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+    let w = 0, h = 0, pts = [];
+    function resize() {
+      w = canvas.width = window.innerWidth;
+      h = canvas.height = window.innerHeight;
+      const count = Math.min(38, Math.max(14, Math.floor((w * h) / 36000)));
+      pts = Array.from({ length: count }, () => ({
+        x: Math.random() * w, y: Math.random() * h,
+        vx: (Math.random() - 0.5) * 0.32, vy: (Math.random() - 0.5) * 0.32,
+        r: Math.random() * 1.9 + 0.9
+      }));
+    }
+    resize();
+    window.addEventListener('resize', resize);
+    function tick() {
+      ctx.clearRect(0, 0, w, h);
+      ctx.fillStyle = 'rgba(59, 130, 246, 0.24)';
+      for (let i = 0; i < pts.length; i++) {
+        const p = pts[i];
+        p.x += p.vx; p.y += p.vy;
+        if (p.x < 0 || p.x > w) p.vx *= -1;
+        if (p.y < 0 || p.y > h) p.vy *= -1;
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();
+        for (let j = i + 1; j < pts.length; j++) {
+          const q = pts[j];
+          const dx = p.x - q.x, dy = p.y - q.y, d2 = dx * dx + dy * dy;
+          if (d2 < 17000) {
+            ctx.strokeStyle = `rgba(99, 102, 241, ${(1 - d2 / 17000) * 0.13})`;
+            ctx.lineWidth = 1;
+            ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke();
+          }
+        }
+      }
+      requestAnimationFrame(tick);
+    }
+    tick();
+  })();
+
+  /* Celebration Confetti Motion Graphic */
+  function launchConfetti() {
+    const canvas = document.getElementById('confetti-canvas');
+    if (!canvas) return;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+    const colors = ['#4f46e5', '#0ea5e9', '#10b981', '#f59e0b', '#ec4899'];
+    const pieces = Array.from({ length: 85 }, () => ({
+      x: canvas.width / 2 + (Math.random() - 0.5) * 240,
+      y: canvas.height * 0.22,
+      vx: (Math.random() - 0.5) * 11,
+      vy: Math.random() * -8 - 3,
+      g: 0.26,
+      size: Math.random() * 7 + 4,
+      rot: Math.random() * 6.28,
+      vr: (Math.random() - 0.5) * 0.2,
+      color: colors[Math.floor(Math.random() * colors.length)],
+      life: 110
+    }));
+    function frame() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      let alive = false;
+      pieces.forEach(p => {
+        if (p.life <= 0) return;
+        alive = true; p.life--;
+        p.vy += p.g; p.x += p.vx; p.y += p.vy; p.rot += p.vr;
+        ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.rot);
+        ctx.globalAlpha = Math.min(1, p.life / 30);
+        ctx.fillStyle = p.color;
+        ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.6);
+        ctx.restore();
+      });
+      if (alive) requestAnimationFrame(frame);
+      else ctx.clearRect(0, 0, canvas.width, canvas.height);
+    }
+    frame();
+  }
+
   void boot();
 })();

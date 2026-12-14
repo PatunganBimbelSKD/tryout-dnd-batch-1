@@ -1,0 +1,1731 @@
+{
+  "metadata": {
+    "title": "TRY OUT 2 SKD CPNS 2026 BATCH 1",
+    "source": "TRY OUT 2 SKD CPNS BATCH 1 (2).pdf",
+    "sourcePages": 111,
+    "questionCount": 110,
+    "maxScore": 550,
+    "objectivePoints": 5,
+    "passingGrade": {
+      "TWK": 65,
+      "TIU": 80,
+      "TKP": 166
+    },
+    "sections": [
+      {
+        "code": "TWK",
+        "name": "Tes Wawasan Kebangsaan (TWK)",
+        "start": 1,
+        "end": 30,
+        "count": 30,
+        "maxScore": 150,
+        "passingGrade": 65
+      },
+      {
+        "code": "TIU",
+        "name": "Tes Intelegensi Umum (TIU)",
+        "start": 31,
+        "end": 65,
+        "count": 35,
+        "maxScore": 175,
+        "passingGrade": 80
+      },
+      {
+        "code": "TKP",
+        "name": "Tes Karakteristik Pribadi (TKP)",
+        "start": 66,
+        "end": 110,
+        "count": 45,
+        "maxScore": 225,
+        "passingGrade": 166
+      }
+    ]
+  },
+  "answers": [
+    {
+      "id": 1,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "C",
+      "topic": "NASIONALISME",
+      "skill": "NASIONALISME",
+      "explanation": "Nasionalisme dalam pelestarian budaya berarti menjaga keaslian nilai dan makna budaya sekaligus adaptif terhadap generasi muda. Opsi C paling tepat karena menyelaraskan kepraktisan permainan bersama pelaku budaya (kolaboratif), tetap menjaga nilai kebersamaan sebagai esensi permainan tradisional, serta mengedukasi peserta mengenai asal-usul budayanya.",
+      "sourcePage": 2
+    },
+    {
+      "id": 2,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "D",
+      "topic": "NASIONALISME",
+      "skill": "NASIONALISME",
+      "explanation": "Masalah utama pada kasus ini adalah pemanfaatan pengetahuan tradisional secara komersial tanpa pelibatan masyarakat pemiliknya dan ketimpangan manfaat ekonomi. Opsi D mencerminkan nasionalisme yang berkeadilan: mengakui hak dan asal-usul budaya lokal, melibatkan masyarakat dalam pengembangan, serta membangun kerja sama dengan pembagian manfaat yang adil.",
+      "sourcePage": 3
+    },
+    {
+      "id": 3,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "A",
+      "topic": "NASIONALISME",
+      "skill": "NASIONALISME",
+      "explanation": "Nasionalisme terhadap kekayaan budaya dan bahasa daerah menuntut penghormatan atas kedaulatan komunitas pemilik tradisi lisan. Opsi A menjawab langsung kekhawatiran komunitas melalui persetujuan penutur (informed consent), batasan pemanfaatan yang jelas, kurasi isi bersama komunitas, dan pembagian manfaat yang adil.",
+      "sourcePage": 4
+    },
+    {
+      "id": 4,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "E",
+      "topic": "NASIONALISME",
+      "skill": "NASIONALISME",
+      "explanation": "Sesuai semangat Sumpah Pemuda dan UU No. 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara, forum internasional yang diselenggarakan di Indonesia wajib mengutamakan Bahasa Indonesia sebagai identitas nasional. Dengan layanan penerjemahan dua arah dan fokus penilaian pada kualitas karya (opsi E), identitas nasional terjaga sekaligus menjamin keadilan bagi semua peserta.",
+      "sourcePage": 5
+    },
+    {
+      "id": 5,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "D",
+      "topic": "NASIONALISME",
+      "skill": "NASIONALISME",
+      "explanation": "Nasionalisme Indonesia berlandaskan Bhinneka Tunggal Ika yang menghargai seluruh budaya Nusantara secara setara tanpa meminggirkan budaya daerah terpencil demi rating semata. Opsi D memastikan ruang representasi yang bermakna bagi budaya yang kurang dikenal sekaligus menegaskan kontribusinya terhadap identitas bangsa.",
+      "sourcePage": 6
+    },
+    {
+      "id": 6,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "E",
+      "topic": "NASIONALISME",
+      "skill": "NASIONALISME",
+      "explanation": "Identitas nasional Indonesia bukan hanya satu budaya tunggal, melainkan persatuan dalam keberagaman (Bhinneka Tunggal Ika). Opsi E merangkai lagu dari berbagai daerah secara terpadu tanpa menghilangkan kekhasan tiap tradisi, sehingga menampilkan kekayaan Nusantara sekaligus pesan persatuan.",
+      "sourcePage": 7
+    },
+    {
+      "id": 7,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "D",
+      "topic": "INTEGRITAS",
+      "skill": "INTEGRITAS",
+      "explanation": "Integritas menuntut kejujuran, kepatuhan pada standar/prosedur, dan keberanian menolak manipulasi data meski ada tekanan atasan atau risiko kerugian finansial. Opsi D paling tepat karena mencatat hasil objektif, melapor lewat jalur resmi, dan mencegah produk berbahaya beredar ke konsumen.",
+      "sourcePage": 8
+    },
+    {
+      "id": 8,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "C",
+      "topic": "INTEGRITAS",
+      "skill": "INTEGRITAS",
+      "explanation": "Perhatikan kata kunci 'TIDAK mencerminkan integritas'. Meminjamkan aset lembaga untuk kepentingan pribadi tanpa persetujuan pengelola aset (opsi C) melanggar aturan resmi meskipun kamera sedang tidak dipakai dan dibuat catatan pribadi. Opsi A, B, D, dan E tetap patuh pada prosedur dan kewenangan pengelola aset.",
+      "sourcePage": 9
+    },
+    {
+      "id": 9,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "D",
+      "topic": "INTEGRITAS",
+      "skill": "INTEGRITAS",
+      "explanation": "Integritas dalam sertifikasi kompetensi (terlebih tanggap darurat yang menyangkut nyawa) menuntut objektivitas dan konsistensi terhadap standar tanpa kompromi atas dasar senioritas atau pengabdian. Opsi D menjaga standar kelulusan tetap tegak sekaligus memberi solusi adil berupa ujian ulang sesuai prosedur.",
+      "sourcePage": 10
+    },
+    {
+      "id": 10,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "B",
+      "topic": "INTEGRITAS",
+      "skill": "INTEGRITAS",
+      "explanation": "Menandatangani berita acara penerimaan penuh padahal barang baru diterima 34 dari 40 unit merupakan pemalsuan dokumen yang berpotensi merugikan keuangan negara/desa. Opsi B mencerminkan integritas tinggi: mencatat fakta sebenarnya, tegas menolak pengesahan fiktif, dan menyelesaikan kekurangan sesuai kontrak.",
+      "sourcePage": 11
+    },
+    {
+      "id": 11,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "B",
+      "topic": "INTEGRITAS",
+      "skill": "INTEGRITAS",
+      "explanation": "Laporan kesiapan sistem peringatan dini banjir bersifat vital bagi keselamatan masyarakat. Menunda koreksi demi citra bertentangan dengan nilai integritas. Opsi B tepat karena memverifikasi fakta gangguan, mengoreksi laporan lewat jalur resmi, dan segera melaporkannya agar ditindaklanjuti.",
+      "sourcePage": 12
+    },
+    {
+      "id": 12,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "B",
+      "topic": "INTEGRITAS",
+      "skill": "INTEGRITAS",
+      "explanation": "Perhatikan kata kunci 'KECUALI'. Meskipun tujuannya baik (tugas kemanusiaan), membagikan sisa voucher secara sepihak tanpa persetujuan pengelola anggaran (opsi B) melanggar tata kelola dan ketentuan organisasi. Opsi A, C, D, dan E semuanya menghormati prosedur dan kewenangan pengelola anggaran.",
+      "sourcePage": 13
+    },
+    {
+      "id": 13,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "B",
+      "topic": "BELA NEGARA",
+      "skill": "BELA NEGARA",
+      "explanation": "Pengamatan drone tak dikenal di sekitar fasilitas pemantauan laut pada pulau terluar berkaitan langsung dengan keamanan dan kedaulatan wilayah negara. Tindakan waspada, mendokumentasikan secara aman, dan melapor ke aparat berwenang merupakan wujud nyata kesadaran Bela Negara sesuai peran warga sipil.",
+      "sourcePage": 14
+    },
+    {
+      "id": 14,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "B",
+      "topic": "BELA NEGARA",
+      "skill": "BELA NEGARA",
+      "explanation": "Patok/penanda batas negara adalah simbol dan bukti yuridis kedaulatan wilayah NKRI yang tidak boleh digeser atau dipindahkan sepihak. Sikap bela negara yang tepat adalah menghentikan penggalian di sekitar titik tersebut, mendokumentasikan, dan melaporkannya kepada instansi berwenang (seperti BNPP/TNI/BIG) sebelum proyek dilanjutkan.",
+      "sourcePage": 15
+    },
+    {
+      "id": 15,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "E",
+      "topic": "BELA NEGARA",
+      "skill": "BELA NEGARA",
+      "explanation": "Serangan phishing yang mencuri data kependudukan dan OTP merupakan ancaman nonmiliter di ruang siber. Wujud bela negara dalam ketahanan siber (opsi E) adalah melindungi data pribadi dengan tidak menyerahkannya, memverifikasi lewat kanal resmi pemerintah, serta melaporkan tautan palsu ke pihak berwenang.",
+      "sourcePage": 16
+    },
+    {
+      "id": 16,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "D",
+      "topic": "BELA NEGARA",
+      "skill": "BELA NEGARA",
+      "explanation": "Permintaan foto KTP, nomor rekening, dan kode OTP lewat tautan tidak resmi adalah modus penipuan siber. Sikap bela negara yang konkret dan protektif (opsi D) meliputi menahan diri tidak mengirim data, memverifikasi langsung ke dinas pertanian resmi, serta melaporkan tautan mencurigakan demi melindungi anggota kelompok tani lain.",
+      "sourcePage": 17
+    },
+    {
+      "id": 17,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "A",
+      "topic": "BELA NEGARA",
+      "skill": "BELA NEGARA",
+      "explanation": "Perjudian online dilarang hukum di Indonesia dan menjadi ancaman serius bagi ketahanan sosial serta ekonomi masyarakat. Kesadaran bela negara (sadar berbangsa dan bernegara serta taat hukum) ditunjukkan dengan menolak tegas promosi judi online dan menyalurkan keahlian pada karya legal yang bermanfaat (opsi A).",
+      "sourcePage": 18
+    },
+    {
+      "id": 18,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "A",
+      "topic": "BELA NEGARA",
+      "skill": "BELA NEGARA",
+      "explanation": "Judi online yang berkedok latihan probabilitas merupakan ancaman nonmiliter yang merusak moral dan masa depan pelajar/mahasiswa. Tindakan bela negara yang paling menyeluruh dan tegas bagi moderator (opsi A) adalah menghentikan penyebaran tautannya, mengedukasi anggota soal risikonya, serta melaporkan akun pelaku lewat mekanisme resmi.",
+      "sourcePage": 19
+    },
+    {
+      "id": 19,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "B",
+      "topic": "PILAR NEGARA",
+      "skill": "PILAR NEGARA",
+      "explanation": "Nilai Pancasila (terutama Sila ke-2 Kemanusiaan yang Adil dan Beradab serta Sila ke-5 Keadilan Sosial) menuntut perlakuan adil dan nondiskriminatif. Karena pelayanan ditujukan kepada pasien lokal berbahasa Indonesia, syarat wawancara bahasa Inggris tidak relevan; menyesuaikan indikator seleksi pada kompetensi klinis yang relevan (opsi B) menjamin keadilan bagi semua pelamar.",
+      "sourcePage": 20
+    },
+    {
+      "id": 20,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "C",
+      "topic": "PILAR NEGARA",
+      "skill": "PILAR NEGARA",
+      "explanation": "Keadilan sosial (Sila kelima Pancasila) bersifat proporsional dan berpihak pada pemerataan akses, bukan sekadar sama rata atau mengutamakan mayoritas jumlah penduduk. Memetakan kebutuhan sekaligus hambatan akses (termasuk desa terpencil dan lansia) lalu menyesuaikan pasokan serta titik distribusi secara transparan (opsi C) adalah wujud paling tepat dari keadilan sosial.",
+      "sourcePage": 21
+    },
+    {
+      "id": 21,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "E",
+      "topic": "PILAR NEGARA",
+      "skill": "PILAR NEGARA",
+      "explanation": "Berdasarkan Pasal 20A ayat (1) UUD NRI Tahun 1945, DPR memiliki tiga fungsi: legislasi, anggaran, dan pengawasan. Fokus utama kegiatan pada soal adalah penyusunan dan pembahasan rancangan undang-undang (RUU) bersama pemerintah, yang merupakan inti dari fungsi legislasi (opsi E).",
+      "sourcePage": 22
+    },
+    {
+      "id": 22,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "C",
+      "topic": "PILAR NEGARA",
+      "skill": "PILAR NEGARA",
+      "explanation": "Berdasarkan UU Mahkamah Konstitusi dan Putusan MK No. 005/PUU-IV/2006, kewenangan Komisi Yudisial tidak mencakup hakim konstitusi. Dugaan pelanggaran kode etik dan perilaku hakim konstitusi diperiksa oleh Majelis Kehormatan Mahkamah Konstitusi (MKMK) tanpa mencampuri substansi putusan perkara (opsi C).",
+      "sourcePage": 23
+    },
+    {
+      "id": 23,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "E",
+      "topic": "PILAR NEGARA",
+      "skill": "PILAR NEGARA",
+      "explanation": "Dalam Pasal 20A ayat (1) UUD NRI Tahun 1945, fungsi pengawasan DPR mencakup pengawasan terhadap pelaksanaan undang-undang, APBN, dan kebijakan pemerintah. Rapat kerja DPR untuk memeriksa realisasi program rehabilitasi mangrove, mengevaluasi pelaksanaannya, dan memberi rekomendasi perbaikan jelas merupakan fungsi pengawasan (opsi E).",
+      "sourcePage": 24
+    },
+    {
+      "id": 24,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "B",
+      "topic": "PILAR NEGARA",
+      "skill": "PILAR NEGARA",
+      "explanation": "Pengadilan Agama merupakan salah satu lingkungan peradilan di bawah Mahkamah Agung. Sesuai Pasal 24B ayat (1) UUD NRI Tahun 1945, Komisi Yudisial berwenang menjaga dan menegakkan kehormatan, keluhuran martabat, serta perilaku hakim di lingkungan peradilan di bawah MA. Maka pengaduan etik diajukan ke Komisi Yudisial (opsi B).",
+      "sourcePage": 25
+    },
+    {
+      "id": 25,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "D",
+      "topic": "BAHASA INDONESIA",
+      "skill": "BAHASA INDONESIA",
+      "explanation": "Paragraf ini berpola campuran (deduktif–induktif): kalimat (1) menyatakan perlunya upaya terpadu antara perbaikan saluran air (infrastruktur), peningkatan daya resap tanah, dan keterlibatan masyarakat, lalu ditegaskan kembali pada kalimat (7) secara berkelanjutan. Opsi D merangkum gagasan utama tersebut secara utuh, sedangkan opsi A, B, C, dan E hanya mewakili kalimat penjelas.",
+      "sourcePage": 26
+    },
+    {
+      "id": 26,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "C",
+      "topic": "BAHASA INDONESIA",
+      "skill": "BAHASA INDONESIA",
+      "explanation": "Paragraf tersebut bersifat deduktif. Kalimat (1) merupakan pernyataan umum yang memuat tiga pilar utama (kesiapan infrastruktur, kemampuan petugas, dan pendampingan masyarakat), yang kemudian dirinci satu per satu pada kalimat (2)–(3) soal infrastruktur, (4) soal petugas, dan (5)–(7) soal pendampingan dan evaluasi.",
+      "sourcePage": 27
+    },
+    {
+      "id": 27,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "D",
+      "topic": "BAHASA INDONESIA",
+      "skill": "BAHASA INDONESIA",
+      "explanation": "Kesimpulan harus merangkum keseluruhan isi paragraf secara menyeluruh. Paragraf menjelaskan bahwa meski aplikasi sudah tersedia dan banyak diunduh, pengguna aktif tetap rendah karena dua faktor: kesulitan memahami fitur (kemudahan penggunaan) dan jadwal pengambilan yang belum cocok (kesesuaian layanan dengan kebutuhan warga). Opsi D mencakup seluruh unsur tersebut secara tepat.",
+      "sourcePage": 28
+    },
+    {
+      "id": 28,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "B",
+      "topic": "BAHASA INDONESIA",
+      "skill": "BAHASA INDONESIA",
+      "explanation": "Opsi B memiliki struktur S–P–O yang jelas, hemat kata, dan paralel ('mencocokkan ... dan melaporkan ...'). Kesalahan pada opsi lain: (A) tidak bersubjek karena didahului preposisi 'Dalam'; (C) tidak hemat/pleonasme ('agar supaya'); (D) pleonasme ('ulang kembali'); (E) tidak sejajar/paralel antara frasa nomina ('hasil pemeriksaan, identifikasi kerusakan') dan verba ('menjelaskan').",
+      "sourcePage": 29
+    },
+    {
+      "id": 29,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "B",
+      "topic": "BAHASA INDONESIA",
+      "skill": "BAHASA INDONESIA",
+      "explanation": "Menurut EYD Edisi V, huruf kapital dipakai sebagai huruf pertama nama peristiwa sejarah tertentu (seperti 'Perang Dunia I', 'Perang Dunia II', 'Konferensi Asia Afrika'). Istilah peristiwa sejarah yang dipakai secara umum dan bukan nama peristiwa tertentu ditulis dengan huruf kecil. Pada opsi B, 'Perang Dunia baru' merujuk konsep umum yang belum terjadi, sehingga seharusnya ditulis 'perang dunia baru'.",
+      "sourcePage": 30
+    },
+    {
+      "id": 30,
+      "section": "TWK",
+      "type": "objective",
+      "correct": "C",
+      "topic": "BAHASA INDONESIA",
+      "skill": "BAHASA INDONESIA",
+      "explanation": "Bentuk baku dari kata dasar 'ubah' ketika mendapat awalan meN- adalah 'mengubah', bukan 'merubah' (karena 'merubah' berasal dari kata dasar 'rubah' yang berarti binatang sejenis anjing). Sementara 'mendokumentasikan', 'memverifikasi', 'mengintegrasikan', dan 'mengevaluasi' semuanya sudah sesuai KBBI.",
+      "sourcePage": 31
+    },
+    {
+      "id": 31,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "C",
+      "topic": "VERBAL - ANALOGI",
+      "skill": "VERBAL - ANALOGI",
+      "explanation": "Hubungan kata adalah [Profesi/Pencipta : Karya yang dihasilkan]. Pemahat menghasilkan karya berupa patung, sebagaimana komponis menghasilkan karya berupa lagu (opsi C). Opsi lain menunjukkan tempat kerja (Petani–Sawah, Dokter–Rumah Sakit) atau alat kerja (Penyanyi–Mikrofon, Pilot–Pesawat).",
+      "sourcePage": 32
+    },
+    {
+      "id": 32,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "B",
+      "topic": "VERBAL - ANALOGI",
+      "skill": "VERBAL - ANALOGI",
+      "explanation": "Hubungan kata adalah [Fenomena/Objek : Intensitas kecil/lemah : Intensitas besar/kuat]. Hujan dengan intensitas kecil disebut rintik dan intensitas besar disebut lebat. Pola setara terdapat pada Suara : Berbisik (intensitas kecil) : Berteriak (intensitas besar) (opsi B).",
+      "sourcePage": 33
+    },
+    {
+      "id": 33,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "D",
+      "topic": "VERBAL - ANALOGI KALIMAT",
+      "skill": "VERBAL - ANALOGI KALIMAT",
+      "explanation": "Pola kalimat asal adalah [Subjek] menggunakan [Alat potong] untuk memotong [Objek/Bahan]. Kalimat yang memiliki struktur dan hubungan objek setara persis adalah 'Raka menggunakan pisau untuk memotong daging' (opsi D).",
+      "sourcePage": 34
+    },
+    {
+      "id": 34,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "B",
+      "topic": "VERBAL - SILOGISME",
+      "skill": "VERBAL - SILOGISME",
+      "explanation": "Premis 1: Bebas gluten → Tidak mengandung tepung gandum. Premis 2: Semua makanan menu khusus → Bebas gluten. Dengan silogisme transitif (P → Q dan Q → R, maka P → R), kesimpulan yang sah adalah 'Semua makanan pada menu khusus tidak mengandung tepung gandum' (opsi B).",
+      "sourcePage": 35
+    },
+    {
+      "id": 35,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "D",
+      "topic": "VERBAL - SILOGISME",
+      "skill": "VERBAL - SILOGISME",
+      "explanation": "Karena seluruh pegawai divisi teknologi telah mengikuti pelatihan keamanan data, dan sebagian dari mereka bekerja secara jarak jauh, maka pasti ada sebagian pegawai yang telah mengikuti pelatihan keamanan data yang bekerja secara jarak jauh (opsi D).",
+      "sourcePage": 36
+    },
+    {
+      "id": 36,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "C",
+      "topic": "VERBAL - PENALARAN LOGIS",
+      "skill": "VERBAL - PENALARAN LOGIS",
+      "explanation": "Argumen bergantung pada asumsi bahwa pembangunan jalur sepeda akan membuat masyarakat beralih dari kendaraan bermotor ke sepeda. Opsi C paling melemahkan karena langsung mematahkan asumsi tersebut: sebagian besar warga tetap memakai kendaraan bermotor akibat jarak tempuh terlalu jauh, sehingga kemacetan tidak berkurang.",
+      "sourcePage": 37
+    },
+    {
+      "id": 37,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "A",
+      "topic": "VERBAL - PENALARAN LOGIS",
+      "skill": "VERBAL - PENALARAN LOGIS",
+      "explanation": "Fakta bahwa sistem bonus berhasil meningkatkan jumlah pekerjaan yang diselesaikan secara langsung mendukung (memperkuat) Argumen 1. Sebaliknya, fakta bahwa pelatihan rutin belum menunjukkan perubahan produktivitas yang berarti melemahkan klaim efektivitas pada Argumen 2. Maka jawabannya A.",
+      "sourcePage": 38
+    },
+    {
+      "id": 38,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "D",
+      "topic": "VERBAL - SILOGISME",
+      "skill": "VERBAL - SILOGISME",
+      "explanation": "Dari 'Semua staf divisi teknologi → pelatihan keamanan siber → sertifikat kompetensi', Kesimpulan (1) PASTI BENAR. Namun Kesimpulan (2) SALAH (kesesatan konversi), karena bisa saja pegawai dari divisi lain juga mengikuti pelatihan dan memperoleh sertifikat. Jadi hanya kesimpulan (1) yang tepat (opsi D).",
+      "sourcePage": 39
+    },
+    {
+      "id": 39,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "D",
+      "topic": "VERBAL - PENALARAN ANALITIS",
+      "skill": "VERBAL - PENALARAN ANALITIS",
+      "explanation": "Susun relasi kecepatan (simbol '>' artinya lebih cepat): Rani tercepat; Luki > Mira; Mira > Nanda; Nanda > Oki > Putri. Jika digabungkan secara berurutan dari yang tercepat hingga terlambat: Rani > Luki > Mira > Nanda > Oki > Putri (opsi D).",
+      "sourcePage": 40
+    },
+    {
+      "id": 40,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "A",
+      "topic": "VERBAL - PENALARAN ANALITIS",
+      "skill": "VERBAL - PENALARAN ANALITIS",
+      "explanation": "Urutan penjemputan dimulai dari rumah paling jauh ke paling dekat sekolah: Eko (paling jauh) → Beni → Arga (di antara Beni dan Citra) → Citra (dijemput setelah Beni) → Dimas (terakhir dijemput, berarti paling dekat sekolah). Karena soal menanyakan urutan dari yang TERDEKAT dengan sekolah, balik urutannya: Dimas – Citra – Arga – Beni – Eko (opsi A).",
+      "sourcePage": 41
+    },
+    {
+      "id": 41,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "E",
+      "topic": "VERBAL - PENALARAN ANALITIS",
+      "skill": "VERBAL - PENALARAN ANALITIS",
+      "explanation": "Menghadap ke tengah meja: arah kanan = berlawanan arah jarum jam (CCW), arah kiri = searah jarum jam (CW). Dari petunjuk:\n1) Tono di kiri Sari dan Sari di antara Xena & Tono → urutan ke kanan (CCW): Tono → Sari → Xena.\n2) Vina di kanan Wawan, dan Uli di kanan Vina → urutan ke kanan (CCW): Wawan → Vina → Uli.\nGabungkan kedua blok 3 orang ini menjadi lingkaran 6 kursi (CCW): Tono → Sari → Xena → Wawan → Vina → Uli → (kembali ke Tono). Maka Wawan duduk tepat di antara Xena dan Vina (opsi E).",
+      "sourcePage": 42
+    },
+    {
+      "id": 42,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "C",
+      "topic": "NUMERIK - BERHITUNG",
+      "skill": "NUMERIK - BERHITUNG",
+      "explanation": "Sederhanakan terlebih dahulu: 80 / 20 = 4. Maka 418 × 4 = 1.672. Di antara pilihan yang tersedia, nilai yang paling mendekati 1.672 adalah 1.675 (selisih hanya 3) (opsi C).",
+      "sourcePage": 43
+    },
+    {
+      "id": 43,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "C",
+      "topic": "NUMERIK - BERHITUNG",
+      "skill": "NUMERIK - BERHITUNG",
+      "explanation": "Sederhanakan: 76 / 19 = 4. Maka 437 × 4 = 1.748. Nilai yang paling mendekati 1.748 adalah 1.750 (selisih hanya 2) (opsi C).",
+      "sourcePage": 44
+    },
+    {
+      "id": 44,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "D",
+      "topic": "NUMERIK - BERHITUNG",
+      "skill": "NUMERIK - BERHITUNG",
+      "explanation": "Hitung masing-masing pasangan:\n• A: 960 ÷ 32 = 30 vs 1080 ÷ 30 = 36 (berbeda)\n• B: 1170 ÷ 30 = 39 vs 1400 ÷ 35 = 40 (berbeda)\n• C: 1320 ÷ 33 = 40 vs 1620 ÷ 36 = 45 (berbeda)\n• D: 1440 ÷ 32 = 45 vs 1800 ÷ 40 = 45 (SAMA!)\n• E: 1500 ÷ 30 = 50 vs 2100 ÷ 40 = 52,5 (berbeda)\nJadi jawaban yang tepat adalah D.",
+      "sourcePage": 45
+    },
+    {
+      "id": 45,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "B",
+      "topic": "NUMERIK - BERHITUNG",
+      "skill": "NUMERIK - BERHITUNG",
+      "explanation": "Hitung masing-masing pasangan:\n• A: 25 × 36 = 900 vs 1760 ÷ 2 = 880 (berbeda)\n• B: 28 × 40 = 1.120 vs 2240 ÷ 2 = 1.120 (SAMA!)\n• C: 32 × 35 = 1.120 vs 2160 ÷ 2 = 1.080 (berbeda)\n• D: 30 × 38 = 1.140 vs 2200 ÷ 2 = 1.100 (berbeda)\n• E: 36 × 30 = 1.080 vs 2100 ÷ 2 = 1.050 (berbeda)\nJadi jawaban yang tepat adalah B.",
+      "sourcePage": 46
+    },
+    {
+      "id": 46,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "C",
+      "topic": "NUMERIK - BERHITUNG",
+      "skill": "NUMERIK - BERHITUNG",
+      "explanation": "864 ÷ 24 = 36.\nPeriksa setiap opsi:\n• A: 600 ÷ 20 = 30\n• B: 720 ÷ 24 = 30\n• C: 900 ÷ 25 = 36 (SAMA!)\n• D: 840 ÷ 28 = 30\n• E: 960 ÷ 30 = 32\nJadi jawabannya C.",
+      "sourcePage": 47
+    },
+    {
+      "id": 47,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "C",
+      "topic": "NUMERIK - KECUKUPAN DATA",
+      "skill": "NUMERIK - KECUKUPAN DATA",
+      "explanation": "Dari (1) saja: y² = 64 menghasilkan dua kemungkinan nilai, yaitu y = 8 atau y = -8 (belum tunggal → tidak cukup). Dari (2) saja: y > 0 memiliki tak hingga kemungkinan (tidak cukup). Jika (1) dan (2) digabungkan, diperoleh nilai tunggal y = 8. Maka kedua pernyataan bersama-sama cukup (opsi C).",
+      "sourcePage": 48
+    },
+    {
+      "id": 48,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "C",
+      "topic": "NUMERIK - KECUKUPAN DATA",
+      "skill": "NUMERIK - KECUKUPAN DATA",
+      "explanation": "Rumus waktu tempuh adalah t = s / v (Jarak ÷ Kecepatan). Pernyataan (1) hanya memberi jarak (s = 525 km), pernyataan (2) hanya memberi kecepatan (v = 75 km/jam), sehingga masing-masing saja tidak cukup. Bersama-sama: t = 525 / 75 = 7 jam. Jadi jawabannya C.",
+      "sourcePage": 49
+    },
+    {
+      "id": 49,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "C",
+      "topic": "NUMERIK - SOAL CERITA & TABEL",
+      "skill": "NUMERIK - SOAL CERITA & TABEL",
+      "explanation": "Hitung total biaya setiap kombinasi (semuanya berkapasitas tepat 240 orang):\n• A (12 Van): 12 × Rp1.900.000 = Rp22.800.000\n• B (6 Bus Sedang): 6 × Rp3.500.000 = Rp21.000.000\n• C (4 Bus Besar): 4 × Rp5.000.000 = Rp20.000.000 (PALING HEMAT)\n• D (6 Van + 2 Bus Besar): Rp11.400.000 + Rp10.000.000 = Rp21.400.000\n• E (2 Van + 2 Bus Sedang + 2 Bus Besar): Rp3.800.000 + Rp7.000.000 + Rp10.000.000 = Rp20.800.000\nBiaya per kursi termurah juga ada pada Bus Besar (Rp83.333/kursi). Jadi jawabannya C.",
+      "sourcePage": 50
+    },
+    {
+      "id": 50,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "D",
+      "topic": "NUMERIK - KECUKUPAN DATA",
+      "skill": "NUMERIK - KECUKUPAN DATA",
+      "explanation": "Dari (1) saja: laju konstan 170 paket/jam → dalam 7 jam menghasilkan x = 7 × 170 = 1.190 paket (CUKUP). Dari (2) saja: karena berbanding senilai dengan waktu kerja, 4/680 = 7/x → x = (7 × 680)/4 = 1.190 paket (CUKUP). Karena masing-masing pernyataan saja sudah cukup menentukan x secara tunggal, jawabannya D.",
+      "sourcePage": 51
+    },
+    {
+      "id": 51,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "C",
+      "topic": "NUMERIK - KECUKUPAN DATA",
+      "skill": "NUMERIK - KECUKUPAN DATA",
+      "explanation": "Rumus luas trapesium: L = ½ × (a + b) × t, sehingga t = 2L / (a + b). Pernyataan (1) hanya memberi a dan b, sedangkan (2) hanya memberi L, sehingga masing-masing saja tidak cukup. Jika digabungkan: t = (2 × 224) / (12 + 20) = 448 / 32 = 14 cm. Jadi kedua pernyataan bersama-sama cukup (opsi C).",
+      "sourcePage": 52
+    },
+    {
+      "id": 52,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "A",
+      "topic": "NUMERIK - KECUKUPAN DATA",
+      "skill": "NUMERIK - KECUKUPAN DATA",
+      "explanation": "Dari pernyataan (1) saja, harga setelah diskon langsung diketahui: Rp1.000.000 − Rp250.000 = Rp750.000 (CUKUP). Dari pernyataan (2) saja, hanya diketahui persentase diskon 25% tanpa mengetahui harga awal (TIDAK CUKUP). Jadi jawabannya A.",
+      "sourcePage": 53
+    },
+    {
+      "id": 53,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "D",
+      "topic": "NUMERIK - KECUKUPAN DATA",
+      "skill": "NUMERIK - KECUKUPAN DATA",
+      "explanation": "Total pendapatan = 250.000p + 150.000q.\n• Dari (1) saja: p = 100 dan q = 140 → total = 25.000.000 + 21.000.000 = Rp46.000.000 (CUKUP).\n• Dari (2) saja: p + q = 240 dan q = p + 40 → 2p + 40 = 240 → p = 100, q = 140 → total = Rp46.000.000 (CUKUP).\nKarena masing-masing pernyataan saja sudah cukup, jawabannya D.",
+      "sourcePage": 54
+    },
+    {
+      "id": 54,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "D",
+      "topic": "NUMERIK - ANALISIS TABEL",
+      "skill": "NUMERIK - ANALISIS TABEL",
+      "explanation": "Hitung pendapatan tiap jenis camilan:\n• Keripik: 48 × Rp8.000 = Rp384.000 (opsi A salah)\n• Biskuit: 30 × Rp13.000 = Rp390.000\n• Wafer: 40 × Rp9.000 = Rp360.000 (Biskuit > Wafer → opsi B salah)\n• Kacang: 25 × Rp16.000 = Rp400.000 (25 < 30 → opsi C salah)\n• Cokelat: 20 × Rp18.000 = Rp360.000\nPendapatan Wafer (Rp360.000) sama dengan pendapatan Cokelat (Rp360.000) → opsi D BENAR. (Opsi E salah karena 25 + 20 = 45 bungkus).",
+      "sourcePage": 55
+    },
+    {
+      "id": 55,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "C",
+      "topic": "NUMERIK - POLA BILANGAN TABEL",
+      "skill": "NUMERIK - POLA BILANGAN TABEL",
+      "explanation": "Amati hubungan antarkolom pada baris kedua dan ketiga:\n• Baris 2: 10² + 7 = 100 + 7 = 107\n• Baris 3: 12² + 5 = 144 + 5 = 149\nPolanya adalah: Kolom 3 = (Kolom 1)² + Kolom 2.\nMaka untuk baris 1: p = 8² + 9 = 64 + 9 = 73 (opsi C).",
+      "sourcePage": 56
+    },
+    {
+      "id": 56,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "C",
+      "topic": "NUMERIK - DERET & POLA TABEL",
+      "skill": "NUMERIK - DERET & POLA TABEL",
+      "explanation": "Uji pola fungsi linier antara Suku ke-n dan Nilai (Un):\n• n = 2 → 2(2) + 7 = 11\n• n = 5 → 2(5) + 7 = 17\n• n = 9 → 2(9) + 7 = 25\n• n = 14 → 2(14) + 7 = 35\nRumus umumnya adalah Un = 2n + 7. Untuk n = 21: x = 2(21) + 7 = 42 + 7 = 49 (opsi C).",
+      "sourcePage": 57
+    },
+    {
+      "id": 57,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "D",
+      "topic": "NUMERIK - DERET & POLA TABEL",
+      "skill": "NUMERIK - DERET & POLA TABEL",
+      "explanation": "Barisan tersebut adalah barisan aritmetika dengan suku pertama a = 11 dan beda b = 18 − 11 = 7.\nRumus suku ke-n: Un = a + (n − 1)b = 11 + 7(n − 1) = 7n + 4.\nCari n saat Un = 95:\n7n + 4 = 95 → 7n = 91 → n = 13 (opsi D).",
+      "sourcePage": 58
+    },
+    {
+      "id": 58,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "C",
+      "topic": "NUMERIK - DERET & POLA TABEL",
+      "skill": "NUMERIK - DERET & POLA TABEL",
+      "explanation": "Amati hubungan antara Suku ke-n dan Nilai (Un):\n• n = 3 → 3(3) + 2 = 11\n• n = 6 → 3(6) + 2 = 20\n• n = 10 → 3(10) + 2 = 32\n• n = 15 → 3(15) + 2 = 47\nRumus umumnya adalah Un = 3n + 2. Maka untuk n = 23: x = 3(23) + 2 = 69 + 2 = 71 (opsi C).",
+      "sourcePage": 59
+    },
+    {
+      "id": 59,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "B",
+      "topic": "FIGURAL - KETIDAKSAMAAN",
+      "skill": "FIGURAL - KETIDAKSAMAAN",
+      "explanation": "Perhatikan sifat simetri putar 180° pada setiap pola petak 6×6: Gambar A, C, D, dan E semuanya memiliki simetri putar 180° (jika diputar 180° tampilannya identik dengan posisi awal) serta memiliki jumlah petak hitam genap. Sebaliknya, Gambar B tidak memiliki simetri putar 180° (petak putih di baris atas kolom ke-4 tidak berpasangan di baris bawah kolom ke-3) dan jumlah petak hitamnya ganjil (17 petak). Jadi gambar yang berbeda adalah B.",
+      "sourcePage": 60
+    },
+    {
+      "id": 60,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "E",
+      "topic": "FIGURAL - SERIAL",
+      "skill": "FIGURAL - SERIAL",
+      "explanation": "Setiap langkah pada seri gambar merupakan hasil rotasi 90° berlawanan arah jarum jam (CCW). Sisi atas Gambar 1 berpindah ke sisi kiri pada Gambar 2, lalu ke sisi bawah pada Gambar 3. Jika Gambar 3 diputar 90° berlawanan arah jarum jam lagi (setara rotasi 180° dari Gambar 2), sisi bawah berpindah ke sisi kanan sehingga menghasilkan pola pada pilihan E.",
+      "sourcePage": 61
+    },
+    {
+      "id": 61,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "C",
+      "topic": "FIGURAL - SERIAL",
+      "skill": "FIGURAL - SERIAL",
+      "explanation": "Amati dua aturan utama: (1) Arah pita putih diagonal bergantian kiri-atas ke kanan-bawah (\\) dan kanan-atas ke kiri-bawah (/), sehingga gambar ke-4 harus berarah (/), menyisakan A, C, dan D. (2) Pada semua gambar soal, posisi lengkungan putih di tepi lingkaran selalu berada 90° searah jarum jam dari ujung oval kecil pada pita. Opsi A terbalik (hasil pencerminan), D memiliki pita ganda yang berbeda, sedangkan C mempertahankan hubungan posisi asli (rotasi 180° dari gambar ke-2). Jadi jawabannya C.",
+      "sourcePage": 62
+    },
+    {
+      "id": 62,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "A",
+      "topic": "FIGURAL - ANALOGI",
+      "skill": "FIGURAL - ANALOGI",
+      "explanation": "Pola transformasi dari lingkaran menjadi bentuk ')(' adalah membelah bangun secara vertikal di tengah menjadi belahan kiri dan kanan, lalu menukar posisi keduanya tanpa membalik (belahan kanan dipindah ke kiri, belahan kiri dipindah ke kanan). Jika aturan yang sama diterapkan pada segitiga: sisi miring kanan (\\) pindah ke kiri dan sisi miring kiri (/) pindah ke kanan sehingga bertemu di bawah membentuk huruf 'V' di atas garis alas mendatar, yaitu pilihan A.",
+      "sourcePage": 63
+    },
+    {
+      "id": 63,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "D",
+      "topic": "FIGURAL - MATRIKS/IRAMA",
+      "skill": "FIGURAL - MATRIKS/IRAMA",
+      "explanation": "Pada setiap baris dari kiri ke kanan, seluruh gambar bunga 6 kelopak beserta posisi titik hitam dan titik putihnya diputar 90° berlawanan arah jarum jam (CCW). Pada baris 1 kolom 2, kelopak hitam berada di arah jam 1, 7, dan 9; titik putih di jam 6; dan dua titik hitam di jam 2 dan 10. Jika diputar 90° berlawanan arah jarum jam, kelopak hitam berpindah ke jam 10, 4, dan 6; titik putih ke jam 3; dan dua titik hitam ke jam 11 dan 7. Gambar yang persis sesuai adalah D.",
+      "sourcePage": 64
+    },
+    {
+      "id": 64,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "E",
+      "topic": "FIGURAL - JARING-JARING KUBUS",
+      "skill": "FIGURAL - JARING-JARING KUBUS",
+      "explanation": "Pada gambar kubus, sisi hitam berdekatan dengan dua sisi abu-abu dan ketiganya bertemu pada satu titik sudut — artinya tidak ada dua dari ketiga sisi tersebut yang saling berhadapan. Periksa pasangan sisi berhadapan pada tiap jaring-jaring: pada A (abu-abu dan hitam berhadapan), B (hitam dan abu-abu berhadapan), C (dua abu-abu berhadapan), dan D (sayap kiri dan sayap kanan abu-abu berhadapan). Hanya jaring-jaring E yang menempatkan satu sisi hitam dan dua sisi abu-abu saling berdekatan di satu titik sudut.",
+      "sourcePage": 65
+    },
+    {
+      "id": 65,
+      "section": "TIU",
+      "type": "objective",
+      "correct": "C",
+      "topic": "FIGURAL - JARING-JARING KUBUS",
+      "skill": "FIGURAL - JARING-JARING KUBUS",
+      "explanation": "Pada kubus soal, ketiga sisi bergaris diagonal saling berdekatan (tidak ada yang berhadapan) dan ketiga garis diagonalnya membentuk segitiga tertutup yang mengelilingi titik sudut persekutuan ketiganya (tidak satu pun diagonal menyentuh sudut persekutuan). Pada opsi A, B, dan E terdapat dua sisi berdiagonal yang saling berhadapan sehingga langsung gugur. Tersisa C dan D: pada D ketiga diagonal justru bertemu di titik sudut persekutuan, sedangkan pada C ketiga diagonal menghindari titik sudut persekutuan dan membentuk segitiga tertutup persis seperti kubus soal.",
+      "sourcePage": 66
+    },
+    {
+      "id": 66,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "D",
+        "C",
+        "E",
+        "A",
+        "B"
+      ],
+      "scores": {
+        "D": 5,
+        "C": 4,
+        "E": 3,
+        "A": 2,
+        "B": 1
+      },
+      "topic": "PELAYANAN PUBLIK",
+      "skill": "PELAYANAN PUBLIK",
+      "explanation": "Aspek Pelayanan Publik menuntut respons cepat, solutif, taat prosedur, dan peka terhadap tenggat warga. Opsi D (skor 5) paling komprehensif karena menelusuri akar masalah, langsung mengoordinasikan verifikasi dengan petugas berwenang, serta mengupayakan kelanjutan pendaftaran melalui mekanisme sah dengan memperhatikan batas waktu 2 hari.",
+      "sourcePage": 67
+    },
+    {
+      "id": 67,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "B",
+        "E",
+        "C",
+        "A",
+        "D"
+      ],
+      "scores": {
+        "B": 5,
+        "E": 4,
+        "C": 3,
+        "A": 2,
+        "D": 1
+      },
+      "topic": "PELAYANAN PUBLIK",
+      "skill": "PELAYANAN PUBLIK",
+      "explanation": "Warga lansia membutuhkan kepastian sebelum tenggat besok saat sistem terganggu. Opsi B (skor 5) paling unggul karena lengkap dari hulu ke hilir: memverifikasi syarat, mengoordinasikan jalur alternatif yang sah dengan pihak berwenang, mendokumentasikan gangguan sistem, serta memastikan tindak lanjut tuntas sebelum batas waktu.",
+      "sourcePage": 68
+    },
+    {
+      "id": 68,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "B",
+        "D",
+        "C",
+        "E",
+        "A"
+      ],
+      "scores": {
+        "B": 5,
+        "D": 4,
+        "C": 3,
+        "E": 2,
+        "A": 1
+      },
+      "topic": "PELAYANAN PUBLIK",
+      "skill": "PELAYANAN PUBLIK",
+      "explanation": "Opsi B (skor 5) menunjukkan pelayanan publik yang proaktif, terstruktur, dan berorientasi hasil: memeriksa dokumen dan riwayat data, langsung mengoordinasikan pembaruan dengan pihak berwenang, serta mengawal tindak lanjut pendaftaran lewat prosedur sah sebelum masuk sekolah tiga hari lagi.",
+      "sourcePage": 69
+    },
+    {
+      "id": 69,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "D",
+        "E",
+        "A",
+        "C",
+        "B"
+      ],
+      "scores": {
+        "D": 5,
+        "E": 4,
+        "A": 3,
+        "C": 2,
+        "B": 1
+      },
+      "topic": "PELAYANAN PUBLIK",
+      "skill": "PELAYANAN PUBLIK",
+      "explanation": "Dalam pelayanan publik, hak warga yang sudah resmi reservasi harus diperjuangkan secara adil tanpa mengorbankan hak pengunjung lain. Opsi D (skor 5) paling lengkap: memverifikasi keabsahan reservasi, berkoordinasi sesuai kewenangan tanpa merugikan pengunjung lain, memberi kepastian tindak lanjut, sekaligus mencatat kendala sistem untuk perbaikan.",
+      "sourcePage": 70
+    },
+    {
+      "id": 70,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "B",
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "scores": {
+        "B": 5,
+        "A": 4,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "topic": "PELAYANAN PUBLIK",
+      "skill": "PELAYANAN PUBLIK",
+      "explanation": "Keselamatan dan perlindungan anak (child safety) adalah prioritas utama saat anak terpisah di ruang publik. Opsi B (skor 5) paling tepat dan aman karena mencakup 3 pilar krusial: menjaga anak di area aman dengan pendampingan, mengoordinasikan pencarian resmi lewat petugas & data perjalanan, serta memverifikasi identitas keluarga sebelum menyerahkan anak.",
+      "sourcePage": 71
+    },
+    {
+      "id": 71,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "C",
+        "A",
+        "D",
+        "B",
+        "E"
+      ],
+      "scores": {
+        "C": 5,
+        "A": 4,
+        "D": 3,
+        "B": 2,
+        "E": 1
+      },
+      "topic": "PELAYANAN PUBLIK",
+      "skill": "PELAYANAN PUBLIK",
+      "explanation": "Karena ada pihak asing yang mengaku kerabat namun hubungannya belum terverifikasi, risiko keamanan anak sangat tinggi. Opsi C (skor 5) paling tepat karena menjaga anak tetap dalam pengawasan, melibatkan keamanan dan poliklinik terkait, serta tegas memverifikasi identitas dan hubungan penjemput sebelum menyerahkan anak.",
+      "sourcePage": 72
+    },
+    {
+      "id": 72,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "C",
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "scores": {
+        "C": 5,
+        "A": 4,
+        "B": 3,
+        "D": 2,
+        "E": 1
+      },
+      "topic": "PELAYANAN PUBLIK",
+      "skill": "PELAYANAN PUBLIK",
+      "explanation": "Kasus ini menguji pelayanan publik inklusif bagi penyandang disabilitas sekaligus prosedur keamanan darurat. Opsi C (skor 5) paling menyeluruh: menjaga anak di titik aman (tidak membiarkan dibawa berkeliling), memakai komunikasi visual yang ramah gangguan pendengaran, mencocokkan data registrasi antartenda, serta memverifikasi identitas ibu lewat petugas resmi.",
+      "sourcePage": 73
+    },
+    {
+      "id": 73,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "E",
+        "D",
+        "C",
+        "A",
+        "B"
+      ],
+      "scores": {
+        "E": 5,
+        "D": 4,
+        "C": 3,
+        "A": 2,
+        "B": 1
+      },
+      "topic": "PELAYANAN PUBLIK",
+      "skill": "PELAYANAN PUBLIK",
+      "explanation": "Opsi E (skor 5) menjawab masalah jangka pendek maupun akar masalah secara sekaligus: memverifikasi keabsahan surat pindah, mengoordinasikan sinkronisasi data ke pihak berwenang, dan mengupayakan alternatif administrasi yang sah agar hak pendaftaran sekolah anak tetap terpenuhi sebelum tenggat dua hari.",
+      "sourcePage": 74
+    },
+    {
+      "id": 74,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "B",
+        "E",
+        "A",
+        "C",
+        "D"
+      ],
+      "scores": {
+        "B": 5,
+        "E": 4,
+        "A": 3,
+        "C": 2,
+        "D": 1
+      },
+      "topic": "PROFESIONALISME",
+      "skill": "PROFESIONALISME",
+      "explanation": "Profesionalisme saat menghadapi dua tugas mendesak yang berbenturan menuntut komunikasi objektif soal tenggat/dampak kepada pimpinan, penyepakatan prioritas, serta delegasi terukur kepada rekan kompeten dengan kendali mutu (verifikasi akhir terjadwal). Semua unsur tersebut tercakup utuh pada opsi B (skor 5).",
+      "sourcePage": 75
+    },
+    {
+      "id": 75,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "C",
+        "A",
+        "D",
+        "B",
+        "E"
+      ],
+      "scores": {
+        "C": 5,
+        "A": 4,
+        "D": 3,
+        "B": 2,
+        "E": 1
+      },
+      "topic": "PROFESIONALISME",
+      "skill": "PROFESIONALISME",
+      "explanation": "Karena pimpinan belum mengetahui adanya benturan jadwal, langkah profesional terbaik (opsi C, skor 5) adalah menjelaskan tenggat dan konsekuensi kedua tugas, menyepakati prioritas bersama pimpinan, dan mendelegasikan pemeriksaan ke anggota kompeten disertai mekanisme verifikasi akhir yang jelas agar akurasi data bantuan tetap terjaga.",
+      "sourcePage": 76
+    },
+    {
+      "id": 76,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "B",
+        "C",
+        "D",
+        "A",
+        "E"
+      ],
+      "scores": {
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "A": 2,
+        "E": 1
+      },
+      "topic": "PROFESIONALISME",
+      "skill": "PROFESIONALISME",
+      "explanation": "Kunci profesionalisme saat prioritas dua pekerjaan penting belum dijelaskan atasan adalah klarifikasi tenggat dan dampaknya secara transparan, menyepakati prioritas, lalu membagi kerja sesuai kompetensi tim dengan kontrol verifikasi akhir (opsi B, skor 5).",
+      "sourcePage": 77
+    },
+    {
+      "id": 77,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "D",
+        "A",
+        "E",
+        "B",
+        "C"
+      ],
+      "scores": {
+        "D": 5,
+        "A": 4,
+        "E": 3,
+        "B": 2,
+        "C": 1
+      },
+      "topic": "PROFESIONALISME",
+      "skill": "PROFESIONALISME",
+      "explanation": "Karena pertemuan penilai eksternal tidak bisa dijadwal ulang dan peserta pelatihan sudah hadir, solusi profesional adalah delegasi efektif yang memberdayakan anggota kompeten: menetapkan target dan pembagian peran secara jelas serta mekanisme pemantauan/evaluasi dan pelaporan selama acara berlangsung (opsi D, skor 5).",
+      "sourcePage": 78
+    },
+    {
+      "id": 78,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "A",
+        "B",
+        "D",
+        "C",
+        "E"
+      ],
+      "scores": {
+        "A": 5,
+        "B": 4,
+        "D": 3,
+        "C": 2,
+        "E": 1
+      },
+      "topic": "PROFESIONALISME",
+      "skill": "PROFESIONALISME",
+      "explanation": "Opsi A (skor 5) sangat presisi terhadap kendala kewenangan pada soal: mengklarifikasi penugasan ke pimpinan, mendelegasikan pimpinan rapat kepada anggota kompeten dengan batas kewenangan yang jelas, dan tetap memegang tanggung jawab verifikasi akhir sebelum pengesahan.",
+      "sourcePage": 79
+    },
+    {
+      "id": 79,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "E",
+        "B",
+        "D",
+        "A",
+        "C"
+      ],
+      "scores": {
+        "E": 5,
+        "B": 4,
+        "D": 3,
+        "A": 2,
+        "C": 1
+      },
+      "topic": "PROFESIONALISME",
+      "skill": "PROFESIONALISME",
+      "explanation": "Opsi E (skor 5) paling matang secara manajerial dan profesional: menetapkan penanggung jawab pengganti yang kompeten secara formal, memperjelas target dan batas kewenangannya, serta menjaga sistem koordinasi, evaluasi, dan pelaporan tetap berjalan mulus selama Anda bertugas di tempat lain.",
+      "sourcePage": 80
+    },
+    {
+      "id": 80,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "D",
+        "A",
+        "C",
+        "B",
+        "E"
+      ],
+      "scores": {
+        "D": 5,
+        "A": 4,
+        "C": 3,
+        "B": 2,
+        "E": 1
+      },
+      "topic": "PROFESIONALISME",
+      "skill": "PROFESIONALISME",
+      "explanation": "Profesionalisme dalam menyeimbangkan tugas kantor dan kondisi darurat keluarga menuntut rencana kontingensi (contingency plan) yang matang. Opsi D (skor 5) paling unggul karena menyepakati pendampingan keluarga, membagi tugas tim sesuai kompetensi, sekaligus menyiapkan skema pengalihan tanggung jawab apabila situasi kesehatan pasangan memburuk.",
+      "sourcePage": 81
+    },
+    {
+      "id": 81,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "E",
+        "D",
+        "C",
+        "A",
+        "B"
+      ],
+      "scores": {
+        "E": 5,
+        "D": 4,
+        "C": 3,
+        "A": 2,
+        "B": 1
+      },
+      "topic": "PROFESIONALISME",
+      "skill": "PROFESIONALISME",
+      "explanation": "Opsi E (skor 5) menjawab langsung kekhawatiran soal ketidakpastian kondisi pasangan dan kebutuhan keputusan tim: mengatur pendampingan keluarga, membagi verifikasi sesuai kompetensi, serta menetapkan mekanisme pengambilan keputusan dan pengalihan tanggung jawab jika kondisi berubah.",
+      "sourcePage": 82
+    },
+    {
+      "id": 82,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "C",
+        "B",
+        "A",
+        "D",
+        "E"
+      ],
+      "scores": {
+        "C": 5,
+        "B": 4,
+        "A": 3,
+        "D": 2,
+        "E": 1
+      },
+      "topic": "JEJARING KERJA",
+      "skill": "JEJARING KERJA",
+      "explanation": "Jejaring kerja lintas unit menuntut penyelarasan tujuan, pembagian peran yang jelas, dan verifikasi bersama demi kualitas layanan publik. Opsi C (skor 5) menyatukan ketiga tim melalui kesepakatan data terverifikasi, PIC pembaruan tiap bagian, dan pengujian alur bersama sebelum dirilis ke masyarakat.",
+      "sourcePage": 83
+    },
+    {
+      "id": 83,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "B",
+        "D",
+        "A",
+        "E",
+        "C"
+      ],
+      "scores": {
+        "B": 5,
+        "D": 4,
+        "A": 3,
+        "E": 2,
+        "C": 1
+      },
+      "topic": "JEJARING KERJA",
+      "skill": "JEJARING KERJA",
+      "explanation": "Dalam jejaring kerja, ketergantungan pada satu individu diatasi dengan kolaborasi dan transfer pengetahuan yang terstruktur. Opsi B (skor 5) paling efektif karena memetakan sisa pekerjaan, mengatur alih pengetahuan ke anggota kompeten, membagi tugas jelas, dan menerapkan pemeriksaan silang (cross-check) demi akurasi laporan.",
+      "sourcePage": 84
+    },
+    {
+      "id": 84,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "D",
+        "B",
+        "A",
+        "E",
+        "C"
+      ],
+      "scores": {
+        "D": 5,
+        "B": 4,
+        "A": 3,
+        "E": 2,
+        "C": 1
+      },
+      "topic": "JEJARING KERJA",
+      "skill": "JEJARING KERJA",
+      "explanation": "Opsi D (skor 5) mencerminkan kepemimpinan kolaboratif dan jejaring kerja yang suportif sekaligus akuntabel: mendampingi anggota baru memahami alur, membagi tugas secara proporsional sesuai kemampuan, dan mengawal kesesuaian informasi agar tidak ada peserta yang dirugikan menjelang H-2.",
+      "sourcePage": 85
+    },
+    {
+      "id": 85,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "B",
+        "C",
+        "A",
+        "E",
+        "D"
+      ],
+      "scores": {
+        "B": 5,
+        "C": 4,
+        "A": 3,
+        "E": 2,
+        "D": 1
+      },
+      "topic": "JEJARING KERJA",
+      "skill": "JEJARING KERJA",
+      "explanation": "Jejaring kerja yang inklusif menghargai kontribusi semua pihak tanpa memandang hierarki serta memberdayakan rekan yang ragu. Opsi B (skor 5) paling tepat karena membangun kepercayaan diri petugas secara personal, membantunya menyusun data lapangan yang kuat, lalu memfasilitasi ia menyampaikan sendiri rekomendasinya di forum rapat berikutnya.",
+      "sourcePage": 86
+    },
+    {
+      "id": 86,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "E",
+        "A",
+        "B",
+        "D",
+        "C"
+      ],
+      "scores": {
+        "E": 5,
+        "A": 4,
+        "B": 3,
+        "D": 2,
+        "C": 1
+      },
+      "topic": "JEJARING KERJA",
+      "skill": "JEJARING KERJA",
+      "explanation": "Opsi E (skor 5) secara utuh mengatasi keraguan psikologis fasilitator desa sekaligus mengintegrasikan pengetahuan lokal ke forum teknis: berdiskusi secara pribadi, membantu merapikan peta/bukti lapangan, dan memfasilitasi penyampaian langsung di rapat sebelum keputusan final ditetapkan.",
+      "sourcePage": 87
+    },
+    {
+      "id": 87,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "E",
+        "A",
+        "C",
+        "D",
+        "B"
+      ],
+      "scores": {
+        "E": 5,
+        "A": 4,
+        "C": 3,
+        "D": 2,
+        "B": 1
+      },
+      "topic": "JEJARING KERJA",
+      "skill": "JEJARING KERJA",
+      "explanation": "Konflik kepentingan antarwilayah dalam jejaring kerja diselesaikan secara objektif, transparan, dan partisipatif. Opsi E (skor 5) paling lengkap karena mengajak ketiga desa menyepakati indikator penilaian sejak awal (kebutuhan, kelayakan teknis, akses pengiriman) sekaligus merumuskan mekanisme penggunaan bersama.",
+      "sourcePage": 88
+    },
+    {
+      "id": 88,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "D",
+        "C",
+        "B",
+        "E",
+        "A"
+      ],
+      "scores": {
+        "D": 5,
+        "C": 4,
+        "B": 3,
+        "E": 2,
+        "A": 1
+      },
+      "topic": "JEJARING KERJA",
+      "skill": "JEJARING KERJA",
+      "explanation": "Memelihara dan menghidupkan kembali jejaring kerja yang pernah terbangun sangat efektif bila dilakukan dengan komunikasi proaktif dan saling menguntungkan. Opsi D (skor 5) paling tepat karena langsung menghubungi pengurus aktif, memetakan kebutuhan dan kapasitas secara terbuka, serta menyepakati peran dan kolaborasi yang saling bermanfaat.",
+      "sourcePage": 89
+    },
+    {
+      "id": 89,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "A",
+        "C",
+        "D",
+        "B",
+        "E"
+      ],
+      "scores": {
+        "A": 5,
+        "C": 4,
+        "D": 3,
+        "B": 2,
+        "E": 1
+      },
+      "topic": "JEJARING KERJA",
+      "skill": "JEJARING KERJA",
+      "explanation": "Opsi A (skor 5) paling objektif dan kolaboratif dalam menjembatani kepentingan tiga kecamatan: menyepakati indikator bersama yang mencakup seluruh argumen (risiko bencana, kelayakan lokasi, dan waktu jangkau), lalu merumuskan rekomendasi lokasi dan pembagian cakupan layanan secara partisipatif.",
+      "sourcePage": 90
+    },
+    {
+      "id": 90,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "C"
+      ],
+      "scores": {
+        "A": 5,
+        "B": 4,
+        "D": 3,
+        "E": 2,
+        "C": 1
+      },
+      "topic": "SOSIAL BUDAYA",
+      "skill": "SOSIAL BUDAYA",
+      "explanation": "Aspek Sosial Budaya menuntut penghormatan terhadap kearifan lokal (musyawarah bersama tokoh masyarakat) sekaligus menjaga martabat dan privasi warga. Opsi A (skor 5) memadukan keduanya secara harmonis: sosialisasi tetap lewat musyawarah bersama tokoh masyarakat, sedangkan pendataan kondisi ekonomi dilakukan secara pribadi tanpa membuka data sensitif di depan umum.",
+      "sourcePage": 91
+    },
+    {
+      "id": 91,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "E",
+        "B",
+        "C",
+        "D",
+        "A"
+      ],
+      "scores": {
+        "E": 5,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "A": 1
+      },
+      "topic": "SOSIAL BUDAYA",
+      "skill": "SOSIAL BUDAYA",
+      "explanation": "Opsi E (skor 5) paling adil, inklusif, dan menghargai keberagaman daerah: memfasilitasi kesepakatan kriteria keterwakilan wilayah sekaligus kesiapan peserta, lalu menata 20 stan secara transparan agar semua wilayah terwakili tanpa mengganggu kesiapan acara.",
+      "sourcePage": 92
+    },
+    {
+      "id": 92,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "D",
+        "C",
+        "A",
+        "B",
+        "E"
+      ],
+      "scores": {
+        "D": 5,
+        "C": 4,
+        "A": 3,
+        "B": 2,
+        "E": 1
+      },
+      "topic": "SOSIAL BUDAYA",
+      "skill": "SOSIAL BUDAYA",
+      "explanation": "Menghormati keyakinan dan pantangan makan pengungsi dalam kondisi darurat adalah wujud kepekaan sosial budaya yang tinggi. Opsi D (skor 5) paling sistematis dan adil: mengonfirmasi kebutuhan setiap kelompok, memeriksa kecocokan bahan bersama dapur umum, serta menyediakan alternatif aman tanpa mengurangi hak pengungsi lain.",
+      "sourcePage": 93
+    },
+    {
+      "id": 93,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "E",
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "scores": {
+        "E": 5,
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 1
+      },
+      "topic": "SOSIAL BUDAYA",
+      "skill": "SOSIAL BUDAYA",
+      "explanation": "Pendekatan sosial budaya terbaik saat tradisi berbenturan dengan kesehatan adalah dialog empatik yang menghormati makna budaya sekaligus menjaga keselamatan medis. Opsi E (skor 5) menggali makna pantangan bersama keluarga, melibatkan tenaga kesehatan, dan menyepakati menu bergizi yang aman tanpa mengabaikan nilai budaya.",
+      "sourcePage": 94
+    },
+    {
+      "id": 94,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "B",
+        "D",
+        "E",
+        "A",
+        "C"
+      ],
+      "scores": {
+        "B": 5,
+        "D": 4,
+        "E": 3,
+        "A": 2,
+        "C": 1
+      },
+      "topic": "SOSIAL BUDAYA",
+      "skill": "SOSIAL BUDAYA",
+      "explanation": "Opsi B (skor 5) paling bijak dan solutif: menghargai makna tradisi lewat diskusi bersama keluarga, menghadirkan penjelasan medis yang kredibel dari bidan mengenai risiko infeksi, lalu menyepakati penggantian ke bentuk simbol tradisi yang aman (tidak menaburkan bubuk ke tali pusat bayi).",
+      "sourcePage": 95
+    },
+    {
+      "id": 95,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "B",
+        "E",
+        "A",
+        "C",
+        "D"
+      ],
+      "scores": {
+        "B": 5,
+        "E": 4,
+        "A": 3,
+        "C": 2,
+        "D": 1
+      },
+      "topic": "SOSIAL BUDAYA",
+      "skill": "SOSIAL BUDAYA",
+      "explanation": "Opsi B (skor 5) paling unggul karena memadukan penghormatan tradisi dan keselamatan mutlak bagi bayi: melibatkan keluarga dan tokoh adat untuk membahas makna simbol cahaya, menjelaskan risiko kebakaran bersama petugas kesehatan, lalu menyepakati alternatif penerangan tanpa api terbuka.",
+      "sourcePage": 96
+    },
+    {
+      "id": 96,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "D",
+        "E",
+        "C",
+        "B",
+        "A"
+      ],
+      "scores": {
+        "D": 5,
+        "E": 4,
+        "C": 3,
+        "B": 2,
+        "A": 1
+      },
+      "topic": "SOSIAL BUDAYA",
+      "skill": "SOSIAL BUDAYA",
+      "explanation": "Opsi D (skor 5) menghormati nilai dan kebiasaan keluarga tanpa meminggirkan peran kepemimpinan siswa maupun keadilan penilaian: mengajak siswa dan keluarga berdialog, menyepakati penyesuaian partisipasi bersama panitia, serta menjaga kesetaraan tujuan kerja sama dan penilaian.",
+      "sourcePage": 97
+    },
+    {
+      "id": 97,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "D",
+        "B",
+        "C",
+        "A",
+        "E"
+      ],
+      "scores": {
+        "D": 5,
+        "B": 4,
+        "C": 3,
+        "A": 2,
+        "E": 1
+      },
+      "topic": "TEKNOLOGI INFORMASI DAN KOMUNIKASI (TIK)",
+      "skill": "TEKNOLOGI INFORMASI DAN KOMUNIKASI (TIK)",
+      "explanation": "Tata kelola TIK dan keamanan dokumen (RBAC & audit trail) menuntut kontrol akses berbasis peran (role-based access), penguncian versi final yang telah disahkan, serta alur persetujuan dan version history untuk setiap revisi resmi (opsi D, skor 5) agar dokumen aman sekaligus tetap mendukung kolaborasi.",
+      "sourcePage": 98
+    },
+    {
+      "id": 98,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "C",
+        "A",
+        "D",
+        "B",
+        "E"
+      ],
+      "scores": {
+        "C": 5,
+        "A": 4,
+        "D": 3,
+        "B": 2,
+        "E": 1
+      },
+      "topic": "TEKNOLOGI INFORMASI DAN KOMUNIKASI (TIK)",
+      "skill": "TEKNOLOGI INFORMASI DAN KOMUNIKASI (TIK)",
+      "explanation": "Sesuai prinsip perlindungan data pribadi (data minimization & incident response), opsi C (skor 5) paling lengkap: segera menonaktifkan tautan publik, mengaudit log akses/kemungkinan penyalinan data bocor, lalu membagikan data minimum (nama & jenis pelatihan saja) via izin khusus agar pencetakan sertifikat besok tidak terhambat.",
+      "sourcePage": 99
+    },
+    {
+      "id": 99,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "C",
+        "A",
+        "E",
+        "B",
+        "D"
+      ],
+      "scores": {
+        "C": 5,
+        "A": 4,
+        "E": 3,
+        "B": 2,
+        "D": 1
+      },
+      "topic": "TEKNOLOGI INFORMASI DAN KOMUNIKASI (TIK)",
+      "skill": "TEKNOLOGI INFORMASI DAN KOMUNIKASI (TIK)",
+      "explanation": "Menangani konflik sinkronisasi data (sync conflict) tanpa menghapus pekerjaan valid operator lain membutuhkan isolasi masalah dan pemulihan selektif. Opsi C (skor 5) paling tepat: hentikan sinkronisasi, backup/amankan seluruh versi, telusuri konflik, pulihkan data sah secara selektif, dan verifikasi bersama operator terkait.",
+      "sourcePage": 100
+    },
+    {
+      "id": 100,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "B",
+        "E",
+        "C",
+        "D",
+        "A"
+      ],
+      "scores": {
+        "B": 5,
+        "E": 4,
+        "C": 3,
+        "D": 2,
+        "A": 1
+      },
+      "topic": "TEKNOLOGI INFORMASI DAN KOMUNIKASI (TIK)",
+      "skill": "TEKNOLOGI INFORMASI DAN KOMUNIKASI (TIK)",
+      "explanation": "Dalam pengendalian dokumen digital (document control), nomor revisi tertinggi yang belum disahkan tidak boleh dijadikan acuan audit. Opsi B (skor 5) paling lengkap: memeriksa status pengesahan, menetapkan versi resmi yang sah sebagai standar tunggal, serta menata repositori dan riwayat perubahan agar konsisten di seluruh puskesmas.",
+      "sourcePage": 101
+    },
+    {
+      "id": 101,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "E",
+        "B",
+        "D",
+        "C",
+        "A"
+      ],
+      "scores": {
+        "E": 5,
+        "B": 4,
+        "D": 3,
+        "C": 2,
+        "A": 1
+      },
+      "topic": "TEKNOLOGI INFORMASI DAN KOMUNIKASI (TIK)",
+      "skill": "TEKNOLOGI INFORMASI DAN KOMUNIKASI (TIK)",
+      "explanation": "Opsi E (skor 5) menyelesaikan masalah jangka pendek dan mencegah kejadian berulang: memverifikasi pengesahan, menetapkan dokumen sah sebagai acuan tunggal, serta menerapkan tata kelola file yang sistematis (konvensi penamaan, penguncian versi resmi, dan pengarsipan draf/riwayat perubahan).",
+      "sourcePage": 102
+    },
+    {
+      "id": 102,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "B",
+        "C",
+        "D",
+        "A",
+        "E"
+      ],
+      "scores": {
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "A": 2,
+        "E": 1
+      },
+      "topic": "TEKNOLOGI INFORMASI DAN KOMUNIKASI (TIK)",
+      "skill": "TEKNOLOGI INFORMASI DAN KOMUNIKASI (TIK)",
+      "explanation": "Mencetak dokumen resmi tanpa kepastian persetujuan pejabat berwenang dapat menyesatkan masyarakat. Opsi B (skor 5) paling profesional dan sistematis secara TIK: memeriksa sumber dan otorisasi setiap revisi, menetapkan master document (naskah induk) terverifikasi, mencatat log perubahan, dan mengunci versi sebelum dicetak.",
+      "sourcePage": 103
+    },
+    {
+      "id": 103,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "E",
+        "A",
+        "D",
+        "C",
+        "B"
+      ],
+      "scores": {
+        "E": 5,
+        "A": 4,
+        "D": 3,
+        "C": 2,
+        "B": 1
+      },
+      "topic": "TEKNOLOGI INFORMASI DAN KOMUNIKASI (TIK)",
+      "skill": "TEKNOLOGI INFORMASI DAN KOMUNIKASI (TIK)",
+      "explanation": "Perbedaan format DD/MM/YYYY vs MM/DD/YYYY menimbulkan tanggal ambigu (misal 05/06). Opsi E (skor 5) paling akurat secara data engineering & TIK: menelusuri format tiap sumber, mengonfirmasi tanggal ambigu, menetapkan standar pengolahan seragam, dan memvalidasi ulang rekapitulasi terhadap data asli sebelum dipakai pimpinan.",
+      "sourcePage": 104
+    },
+    {
+      "id": 104,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "B",
+        "A",
+        "C",
+        "E",
+        "D"
+      ],
+      "scores": {
+        "B": 5,
+        "A": 4,
+        "C": 3,
+        "E": 2,
+        "D": 1
+      },
+      "topic": "ANTI RADIKALISME",
+      "skill": "ANTI RADIKALISME",
+      "explanation": "Aspek Anti Radikalisme menekankan pencegahan narasi kebencian, stigmatisasi, dan penyalahan sepihak terhadap kelompok tertentu. Opsi B (skor 5) paling tegas dan objektif: memverifikasi arsip asli, membandingkan sumber kredibel, dan memperbaiki narasi yang menyudutkan kelompok pendatang tanpa dasar kuat.",
+      "sourcePage": 105
+    },
+    {
+      "id": 105,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "E",
+        "C",
+        "A",
+        "D",
+        "B"
+      ],
+      "scores": {
+        "E": 5,
+        "C": 4,
+        "A": 3,
+        "D": 2,
+        "B": 1
+      },
+      "topic": "ANTI RADIKALISME",
+      "skill": "ANTI RADIKALISME",
+      "explanation": "Opsi E (skor 5) paling kuat dalam mencegah penyebaran prasangka antarkelompok (anti radikalisme/intoleransi): menelaah rekaman secara utuh, membandingkannya dengan arsip sejarah tepercaya, dan memperbaiki kesimpulan yang menyudutkan kelompok tertentu agar publik memperoleh konteks objektif.",
+      "sourcePage": 106
+    },
+    {
+      "id": 106,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "D",
+        "A",
+        "C",
+        "E",
+        "B"
+      ],
+      "scores": {
+        "D": 5,
+        "A": 4,
+        "C": 3,
+        "E": 2,
+        "B": 1
+      },
+      "topic": "ANTI RADIKALISME",
+      "skill": "ANTI RADIKALISME",
+      "explanation": "Anti radikalisme dan anti diskriminasi menolak generalisasi negatif terhadap kelompok berdasarkan konflik masa lalu. Opsi D (skor 5) paling bijak dan adil: tetap empatik mendengarkan kekhawatiran warga, memeriksa fakta secara objektif, lalu menilai kompetensi tiap relawan secara individual dan transparan.",
+      "sourcePage": 107
+    },
+    {
+      "id": 107,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "A",
+        "D",
+        "E",
+        "B",
+        "C"
+      ],
+      "scores": {
+        "A": 5,
+        "D": 4,
+        "E": 3,
+        "B": 2,
+        "C": 1
+      },
+      "topic": "ANTI RADIKALISME",
+      "skill": "ANTI RADIKALISME",
+      "explanation": "Opsi A (skor 5) secara tajam melawan stereotip dan kebijakan diskriminatif terhadap kelompok masyarakat pesisir dengan pendekatan berbasis bukti: memeriksa kesetaraan aturan, membandingkan akses dan jadwal layanan, serta mengklarifikasi kendala nyata peminjam sebelum menarik kesimpulan.",
+      "sourcePage": 108
+    },
+    {
+      "id": 108,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "D",
+        "A",
+        "C",
+        "E",
+        "B"
+      ],
+      "scores": {
+        "D": 5,
+        "A": 4,
+        "C": 3,
+        "E": 2,
+        "B": 1
+      },
+      "topic": "ANTI RADIKALISME",
+      "skill": "ANTI RADIKALISME",
+      "explanation": "Opsi D (skor 5) paling kritis dan adil dalam menolak pelabelan/stereotip terhadap keluarga pedesaan: memeriksa validitas dan keseragaman pendataan, menelaah ketimpangan akses informasi, pembinaan, dan jarak perjalanan, lalu menguji kesimpulan secara objektif sebelum menghakimi kepedulian orang tua.",
+      "sourcePage": 109
+    },
+    {
+      "id": 109,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "D",
+        "A",
+        "C",
+        "E",
+        "B"
+      ],
+      "scores": {
+        "D": 5,
+        "A": 4,
+        "C": 3,
+        "E": 2,
+        "B": 1
+      },
+      "topic": "ANTI RADIKALISME",
+      "skill": "ANTI RADIKALISME",
+      "explanation": "Opsi D (skor 5) meluruskan prasangka sepihak terhadap pekerja industri dengan memverifikasi seluruh faktor objektif yang ada pada soal: memeriksa akurasi pencatatan sistem (kasus reschedule tercatat absen), membandingkan jadwal layanan pagi dengan shift kerja, dan mengklarifikasi hambatan sebelum menyimpulkan penyebabnya.",
+      "sourcePage": 110
+    },
+    {
+      "id": 110,
+      "section": "TKP",
+      "type": "tkp",
+      "ranking": [
+        "B",
+        "A",
+        "D",
+        "C",
+        "E"
+      ],
+      "scores": {
+        "B": 5,
+        "A": 4,
+        "D": 3,
+        "C": 2,
+        "E": 1
+      },
+      "topic": "ANTI RADIKALISME",
+      "skill": "ANTI RADIKALISME",
+      "explanation": "Prinsip Anti Radikalisme dan kemanusiaan universal menolak eksklusivisme kelompok/favoritisme berbasis keanggotaan dalam pelayanan sosial. Opsi B (skor 5) paling tepat karena menyatukan kembali visi kemanusiaan bersama, menyepakati kriteria kebutuhan yang terverifikasi, dan menerapkan seleksi objektif tanpa membeda-bedakan keanggotaan organisasi.",
+      "sourcePage": 111
+    }
+  ]
+}
