@@ -856,3 +856,177 @@ button:focus-visible, input:focus-visible { outline: 3px solid rgba(77,112,235,.
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+
+/* === v2027.2.0: Multi-Paket Switcher, Motion Graphics & Figural Lightbox === */
+#motion-bg-canvas, #confetti-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0;
+}
+#confetti-canvas { z-index: 9999; }
+#app { position: relative; z-index: 1; }
+
+@keyframes floatOrbSlow {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(14px, -18px, 0) scale(1.06); }
+}
+@keyframes cardFadeSlide {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.dashboard-orb-one { animation: floatOrbSlow 12s ease-in-out infinite; }
+.dashboard-orb-two { animation: floatOrbSlow 15s ease-in-out infinite reverse; }
+.dashboard-card, .question-card, .result-card { animation: cardFadeSlide .38s ease-out both; }
+
+.pkg-switcher-section {
+  background: linear-gradient(135deg, rgba(248,250,255,0.96), rgba(238,244,255,0.92));
+  border: 1px solid rgba(37, 99, 235, 0.14);
+  border-radius: 20px;
+  padding: 20px 22px;
+  margin-bottom: 20px;
+}
+.pkg-switcher-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+.pkg-switcher-head h2 { margin: 2px 0 0; font-size: 1.12rem; color: #0f172a; }
+.pkg-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.pkg-card {
+  text-align: left;
+  background: #ffffff;
+  border: 2px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 16px 18px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+  font-family: inherit;
+}
+.pkg-card:hover {
+  transform: translateY(-2px);
+  border-color: #60a5fa;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+.pkg-card.is-active {
+  border-color: #2563eb;
+  background: linear-gradient(180deg, #ffffff 0%, #f0f6ff 100%);
+  box-shadow: 0 12px 28px rgba(37, 99, 235, 0.14);
+}
+.pkg-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.pkg-badge {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  color: #1e293b;
+}
+.pkg-badge-new {
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  color: #ffffff;
+}
+.pkg-active-pill {
+  font-size: 12px;
+  font-weight: 700;
+  color: #15803d;
+}
+.pkg-select-hint {
+  font-size: 12px;
+  font-weight: 600;
+  color: #2563eb;
+}
+.pkg-card strong { font-size: 0.98rem; color: #0f172a; line-height: 1.35; }
+.pkg-card p { margin: 0; font-size: 0.83rem; color: #475569; line-height: 1.45; }
+.pkg-card-foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 8px;
+  margin-top: auto;
+  border-top: 1px solid #e2e8f0;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+.figure-img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 12px auto;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  padding: 6px;
+  cursor: zoom-in;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.figure-img:hover {
+  transform: scale(1.01);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+}
+.fig-lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.82);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 10000;
+}
+.fig-lightbox-inner {
+  position: relative;
+  max-width: min(94vw, 960px);
+  max-height: 90vh;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 14px;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+}
+.fig-lightbox-inner img {
+  display: block;
+  max-width: 100%;
+  max-height: 82vh;
+  object-fit: contain;
+}
+.fig-lightbox-close {
+  position: absolute;
+  top: -12px;
+  right: -12px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: none;
+  background: #0f172a;
+  color: #ffffff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+@media (max-width: 720px) {
+  .pkg-cards-grid { grid-template-columns: 1fr; }
+  .pkg-switcher-section { padding: 14px; }
+  .pkg-card { padding: 14px; }
+}

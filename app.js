@@ -46,13 +46,60 @@
     'sendyd33@gmail.com'
   ]);
   const ACCESS_PASSWORD = 'luluscpns27';
-  const APP_VERSION = '2027.1.0';
+  const APP_VERSION = '2027.2.0';
   const SESSION_DURATION_MS = 8 * 60 * 60 * 1000;
   const TOTAL_SECONDS = 100 * 60;
   const SESSION_KEY = 'patungan-skd-session-v1';
-  const ATTEMPT_KEY = 'patungan-skd-attempt-v2';
-  const LEGACY_ATTEMPT_KEY = 'patungan-skd-attempt-v1';
-  const HISTORY_KEY = 'patungan-skd-history-v1';
+  const ACTIVE_PKG_KEY = 'patungan-skd-active-pkg-v1';
+
+  const PACKAGES = [
+    {
+      id: 'pretest',
+      shortTitle: 'Paket 1 · Pretest',
+      badge: 'PAKET 1 · UTUH',
+      title: 'PRETEST SKD CPNS 2027 BATCH 1',
+      eyebrow: 'BONUS SKD CPNS 2027 · BATCH 1',
+      subtitle: '110 soal TWK · TIU · TKP · 100 menit · Paket Pretest asli',
+      dataScript: './data.js',
+      answerScript: './answer-data.js',
+      qVar: 'SKD_QUESTIONS',
+      vVar: 'SKD_VISUALS',
+      aVar: 'SKD_ANSWER_DATA',
+      attemptKey: 'patungan-skd-attempt-v2',
+      legacyAttemptKey: 'patungan-skd-attempt-v1',
+      historyKey: 'patungan-skd-history-v1'
+    },
+    {
+      id: 'to2',
+      shortTitle: 'Paket 2 · Try Out 2',
+      badge: 'PAKET 2 · BARU',
+      title: 'TRY OUT 2 SKD CPNS 2026 BATCH 1',
+      eyebrow: 'TRY OUT 2 SKD CPNS 2026 · BATCH 1',
+      subtitle: '110 soal TWK · TIU · TKP · 100 menit · Gambar Figural Asli & Pembahasan Lengkap',
+      dataScript: './to2-data.js',
+      answerScript: './to2-answer-data.js',
+      qVar: 'SKD_TO2_QUESTIONS',
+      vVar: 'SKD_TO2_VISUALS',
+      aVar: 'SKD_TO2_ANSWER_DATA',
+      attemptKey: 'patungan-skd-to2-attempt-v1',
+      legacyAttemptKey: null,
+      historyKey: 'patungan-skd-to2-history-v1'
+    }
+  ];
+
+  let activePackageId = (() => {
+    try {
+      const saved = localStorage.getItem(ACTIVE_PKG_KEY);
+      return PACKAGES.some(p => p.id === saved) ? saved : 'pretest';
+    } catch (_) {
+      return 'pretest';
+    }
+  })();
+  let loadedPackageId = null;
+
+  function getActivePackage(id = activePackageId) {
+    return PACKAGES.find(p => p.id === id) || PACKAGES[0];
+  }
   const app = document.getElementById('app');
   let timerHandle = null;
   let toastHandle = null;
@@ -83,8 +130,9 @@
     return encodeURIComponent(normalizeParticipant(name) || 'peserta');
   }
 
-  function participantAttemptKey(name = session?.email || session?.name || 'peserta') {
-    return `${ATTEMPT_KEY}:${participantKey(name)}`;
+  function participantAttemptKey(name = session?.email || session?.name || 'peserta', pkgId = activePackageId) {
+    const pkg = getActivePackage(pkgId);
+    return `${pkg.attemptKey}:${participantKey(name)}`;
   }
 
   function safeTimestamp(value, fallback = Date.now()) {
@@ -157,14 +205,15 @@
     };
   }
 
-  function loadParticipantAttempt(name) {
-    const key = participantAttemptKey(name);
+  function loadParticipantAttempt(name, pkgId = activePackageId) {
+    const pkg = getActivePackage(pkgId);
+    const key = participantAttemptKey(name, pkg.id);
     let saved = readStore(key);
-    if (!saved) {
-      const legacy = readStore(LEGACY_ATTEMPT_KEY);
+    if (!saved && pkg.legacyAttemptKey) {
+      const legacy = readStore(pkg.legacyAttemptKey);
       if (legacy) {
         saved = legacy;
-        removeStore(LEGACY_ATTEMPT_KEY);
+        removeStore(pkg.legacyAttemptKey);
       }
     }
     const normalized = normalizeAttemptRecord(saved);
@@ -173,8 +222,9 @@
     return normalized;
   }
 
-  function getParticipantHistory(name = session?.email || session?.name || 'peserta') {
-    const allRaw = readStore(HISTORY_KEY);
+  function getParticipantHistory(name = session?.email || session?.name || 'peserta', pkgId = activePackageId) {
+    const pkg = getActivePackage(pkgId);
+    const allRaw = readStore(pkg.historyKey);
     const all = allRaw && typeof allRaw === 'object' && !Array.isArray(allRaw) ? allRaw : {};
     const key = participantKey(name);
     const history = all[key];
@@ -183,18 +233,19 @@
       .sort((a,b) => a.finishedAt - b.finishedAt);
     if (JSON.stringify(history) !== JSON.stringify(normalized)) {
       all[key] = normalized;
-      writeStore(HISTORY_KEY, all);
+      writeStore(pkg.historyKey, all);
     }
     return normalized;
   }
 
-  function saveParticipantHistory(history, name = session?.email || session?.name || 'peserta') {
-    const allRaw = readStore(HISTORY_KEY);
+  function saveParticipantHistory(history, name = session?.email || session?.name || 'peserta', pkgId = activePackageId) {
+    const pkg = getActivePackage(pkgId);
+    const allRaw = readStore(pkg.historyKey);
     const all = allRaw && typeof allRaw === 'object' && !Array.isArray(allRaw) ? allRaw : {};
     all[participantKey(name)] = (Array.isArray(history) ? history : [])
       .map((record, index) => normalizeHistoryRecord(record, index, name)).filter(Boolean)
       .sort((a,b) => a.finishedAt - b.finishedAt);
-    const stored = writeStore(HISTORY_KEY, all);
+    const stored = writeStore(pkg.historyKey, all);
     if (!stored && !storageWarningShown) {
       storageWarningShown = true;
       showToast('Penyimpanan browser penuh atau tidak tersedia. Ekspor riwayat secara berkala.');
@@ -257,16 +308,24 @@
     });
   }
 
-  async function loadProtectedData() {
-    if (protectedDataLoaded && QUESTIONS.length === 110 && Object.keys(ANSWERS).length === 110) return;
-    await Promise.all([loadProtectedScript('./data.js'), loadProtectedScript('./answer-data.js')]);
-    QUESTIONS = window.SKD_QUESTIONS || [];
-    VISUALS = window.SKD_VISUALS || {};
-    ANSWER_DATA = window.SKD_ANSWER_DATA || { metadata: {}, answers: [] };
+  async function loadProtectedData(pkgId = activePackageId) {
+    const pkg = getActivePackage(pkgId);
+    if (protectedDataLoaded && loadedPackageId === pkg.id && QUESTIONS.length === 110 && Object.keys(ANSWERS).length === 110) return;
+    if (!window[pkg.qVar] || !window[pkg.aVar]) {
+      await Promise.all([loadProtectedScript(pkg.dataScript), loadProtectedScript(pkg.answerScript)]);
+    }
+    QUESTIONS = window[pkg.qVar] || [];
+    VISUALS = window[pkg.vVar] || {};
+    ANSWER_DATA = window[pkg.aVar] || { metadata: {}, answers: [] };
     ANSWERS = Object.fromEntries((ANSWER_DATA.answers || []).map(item => [item.id, item]));
-    SECTION_META = ANSWER_DATA.metadata?.sections || SECTION_META;
+    SECTION_META = ANSWER_DATA.metadata?.sections || [
+      { code: 'TWK', name: 'Tes Wawasan Kebangsaan (TWK)', start: 1, end: 30, count: 30, maxScore: 150, passingGrade: 65 },
+      { code: 'TIU', name: 'Tes Intelegensi Umum (TIU)', start: 31, end: 65, count: 35, maxScore: 175, passingGrade: 80 },
+      { code: 'TKP', name: 'Tes Karakteristik Pribadi (TKP)', start: 66, end: 110, count: 45, maxScore: 225, passingGrade: 166 }
+    ];
     TOTAL_MAX_SCORE = ANSWER_DATA.metadata?.maxScore || 550;
     protectedDataLoaded = true;
+    loadedPackageId = pkg.id;
     if (QUESTIONS.length !== 110 || Object.keys(ANSWERS).length !== 110) {
       throw new Error('Data tryout tidak lengkap.');
     }
@@ -284,10 +343,26 @@
     ];
     TOTAL_MAX_SCORE = 550;
     protectedDataLoaded = false;
-    delete window.SKD_QUESTIONS;
-    delete window.SKD_VISUALS;
-    delete window.SKD_ANSWER_DATA;
+    loadedPackageId = null;
+    PACKAGES.forEach(p => { delete window[p.qVar]; delete window[p.vVar]; delete window[p.aVar]; });
     document.querySelectorAll('script[data-protected-data="true"]').forEach(node => node.remove());
+  }
+
+  async function switchPackage(pkgId) {
+    const pkg = getActivePackage(pkgId);
+    activePackageId = pkg.id;
+    try { localStorage.setItem(ACTIVE_PKG_KEY, pkg.id); } catch (_) {}
+    stopTimer();
+    reviewMode = false;
+    reviewFilter = 'all';
+    try {
+      await loadProtectedData(pkg.id);
+      attempt = loadParticipantAttempt(session?.email || session?.name, pkg.id);
+      renderWelcome();
+      showToast(`Paket aktif: ${pkg.shortTitle}`);
+    } catch (err) {
+      showToast(err?.message || 'Gagal memuat paket tryout.');
+    }
   }
 
   async function logout() {
@@ -542,15 +617,36 @@
               <button class="text-btn" id="logout-btn">Keluar ↗</button>
             </div>
           </header>
+          <section class="pkg-switcher-section" aria-label="Pilih Paket Tryout">
+            <div class="pkg-switcher-head">
+              <div><span class="panel-kicker">PILIH PAKET TRYOUT</span><h2>Daftar Paket SKD Batch 1</h2></div>
+              <span class="panel-tag">${PACKAGES.length} Paket Tersedia</span>
+            </div>
+            <div class="pkg-cards-grid">
+              ${PACKAGES.map(pkg => {
+                const isActive = pkg.id === activePackageId;
+                const pkgHist = getParticipantHistory(session?.email || session?.name, pkg.id);
+                const pkgAtt = loadParticipantAttempt(session?.email || session?.name, pkg.id);
+                const hasOpen = pkgAtt && !pkgAtt.finished;
+                const best = pkgHist.length ? Math.max(...pkgHist.map(i => Number(i.score) || 0)) : null;
+                return `<button type="button" class="pkg-card ${isActive ? 'is-active' : ''}" data-pkg-id="${pkg.id}">
+                  <div class="pkg-card-top"><span class="pkg-badge ${pkg.id === 'to2' ? 'pkg-badge-new' : ''}">${pkg.badge}</span>${isActive ? '<span class="pkg-active-pill">● Aktif</span>' : '<span class="pkg-select-hint">Pilih →</span>'}</div>
+                  <strong>${pkg.title}</strong>
+                  <p>${pkg.subtitle}</p>
+                  <div class="pkg-card-foot"><span>${pkgHist.length} sesi</span><span>${hasOpen ? '⏳ Sedang berjalan' : (best != null ? '★ Terbaik ' + best : 'Siap dikerjakan')}</span></div>
+                </button>`;
+              }).join('')}
+            </div>
+          </section>
           <div class="dashboard-hero">
             <div class="dashboard-hero-copy">
-              <div class="eyebrow"><span class="live-dot"></span> BONUS SKD CPNS 2027 · BATCH 1</div>
+              <div class="eyebrow"><span class="live-dot"></span> ${getActivePackage().eyebrow}</div>
               <h1>Selamat datang,<br><span>${escapeHTML(session?.email || session?.name || 'Peserta')}.</span></h1>
-              <p>Bangun kesiapanmu selangkah demi selangkah. Setiap sesi latihan tersimpan agar perkembanganmu bisa dipantau.</p>
-              <button class="primary-btn dashboard-start" id="start-btn">${activeAttempt ? 'Lanjutkan Tryout' : 'Mulai Tryout'} <span aria-hidden="true">→</span></button>
-              ${activeAttempt ? '<div class="resume-hint">Ada sesi yang belum selesai. Lanjutkan dari soal terakhir.</div>' : ''}
+              <p>Paket aktif: <strong>${getActivePackage().title}</strong>. Setiap sesi latihan dan progres tiap paket disimpan terpisah agar perkembanganmu terpantau akurat.</p>
+              <button class="primary-btn dashboard-start" id="start-btn">${activeAttempt ? 'Lanjutkan ' + getActivePackage().shortTitle : 'Mulai ' + getActivePackage().shortTitle} <span aria-hidden="true">→</span></button>
+              ${activeAttempt ? '<div class="resume-hint">Ada sesi yang belum selesai pada paket ini. Lanjutkan dari soal terakhir.</div>' : ''}
             </div>
-            <div class="hero-emblem" aria-hidden="true"><div class="emblem-ring"><div class="emblem-core"><span>SKD</span><small>CPNS 2027</small></div></div><div class="emblem-spark spark-a">✦</div><div class="emblem-spark spark-b">✧</div></div>
+            <div class="hero-emblem" aria-hidden="true"><div class="emblem-ring"><div class="emblem-core"><span>SKD</span><small>${activePackageId === 'to2' ? 'TO 2 · B1' : 'PRETEST'}</small></div></div><div class="emblem-spark spark-a">✦</div><div class="emblem-spark spark-b">✧</div></div>
             <div class="hero-footnote"><span>110 SOAL</span><i></i><span>100 MENIT</span><i></i><span>TWK · TIU · TKP</span></div>
           </div>
           <div class="dashboard-metrics">
@@ -584,6 +680,11 @@
         </section>
       </main>`;
 
+    document.querySelectorAll('.pkg-card[data-pkg-id]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (btn.dataset.pkgId && btn.dataset.pkgId !== activePackageId) void switchPackage(btn.dataset.pkgId);
+      });
+    });
     document.getElementById('logout-btn').addEventListener('click', () => { void logout(); });
     document.getElementById('history-btn')?.addEventListener('click', renderHistory);
     document.getElementById('history-btn-bottom')?.addEventListener('click', renderHistory);
@@ -611,7 +712,7 @@
 
   function exportParticipantHistory() {
     const payload = {
-      application: 'Patungan Bimbel SKD — Tryout CPNS 2027 Batch 1',
+      application: `Patungan Bimbel SKD — ${getActivePackage().title}`,
       participant: session?.email || session?.name || 'Peserta',
       exportedAt: new Date().toISOString(),
       note: 'Riwayat dan nilai tersimpan lokal pada perangkat peserta. File ini dapat diimpor kembali pada browser yang sama atau perangkat lain.',
@@ -678,7 +779,7 @@
             <div class="brand-inline"><img src="assets/logo.png" alt="Logo Patungan Bimbel SKD"><div><strong>PATUNGAN BIMBEL SKD</strong><small>Riwayat peserta</small></div></div>
             <button class="soft-btn" id="back-dashboard">← Dashboard</button>
           </header>
-          <div class="history-page-hero"><span class="panel-kicker">PERSONAL PERFORMANCE LOG</span><h1>Riwayat tryout</h1><p>Halo, ${escapeHTML(session?.email || session?.name || 'Peserta')}. Semua sesi yang kamu selesaikan tersimpan di browser perangkat ini.</p></div>
+          <div class="history-page-hero"><span class="panel-kicker">PERSONAL PERFORMANCE LOG</span><h1>Riwayat · ${getActivePackage().shortTitle}</h1><p>Halo, ${escapeHTML(session?.email || session?.name || 'Peserta')}. Semua sesi yang kamu selesaikan tersimpan di browser perangkat ini.</p></div>
           <div class="history-summary-grid">
             <div><small>Total sesi</small><strong>${history.length}</strong></div>
             <div><small>Rata-rata nilai</small><strong>${history.length ? avg : '—'}</strong></div>
@@ -853,7 +954,7 @@
         <div class="test-wrap">
           <section class="test-overview">
             <div class="overview-line">
-              <div class="overview-title"><small>TRYOUT</small><h1>PRETEST SKD CPNS 2027 BATCH 1</h1></div>
+              <div class="overview-title"><small>TRYOUT</small><h1>${getActivePackage().title}</h1></div>
               <div class="timer-pill ${!reviewMode && remaining <= 600 ? 'warning' : ''}" id="timer-pill">◷ <span id="timer-value">${timerText}</span></div>
             </div>
             <div class="progress-line"><span>Soal ${q.id} / ${QUESTIONS.length}</span><span>${answered} dijawab · ${QUESTIONS.length - answered} kosong</span></div>
@@ -1064,6 +1165,7 @@
     saveAttempt();
     reviewMode = false;
     renderResult();
+    if (typeof launchConfetti === 'function') launchConfetti();
   }
 
   function sectionStats() {
@@ -1126,8 +1228,8 @@
       <main class="result-shell result-shell-v3">
         <section class="result-card result-card-v3">
           <div class="result-banner ${result.passed ? 'result-banner-passed' : 'result-banner-failed'}">
-            <small>PATUNGAN BIMBEL SKD · BONUS BATCH 1</small>
-            <div class="result-banner-row"><div><span class="result-verdict">${result.passed ? '✓ LULUS PASSING GRADE' : '! BELUM LULUS PASSING GRADE'}</span><h1>Tryout selesai.</h1><p>Terima kasih, ${escapeHTML(session?.email || session?.name || 'Peserta')}. Berikut evaluasi PRETEST SKD CPNS 2027 BATCH 1.</p></div><div class="total-score-ring"><strong>${result.totalScore}</strong><span>DARI ${TOTAL_MAX_SCORE}</span></div></div>
+            <small>PATUNGAN BIMBEL SKD · ${getActivePackage().eyebrow}</small>
+            <div class="result-banner-row"><div><span class="result-verdict">${result.passed ? '✓ LULUS PASSING GRADE' : '! BELUM LULUS PASSING GRADE'}</span><h1>Tryout selesai.</h1><p>Terima kasih, ${escapeHTML(session?.email || session?.name || 'Peserta')}. Berikut evaluasi ${getActivePackage().title}.</p></div><div class="total-score-ring"><strong>${result.totalScore}</strong><span>DARI ${TOTAL_MAX_SCORE}</span></div></div>
           </div>
           <div class="result-body result-body-v3">
             <div class="result-metrics result-metrics-v3">
@@ -1143,6 +1245,7 @@
             <div class="result-note"><strong>Riwayat tersimpan otomatis.</strong> Nilai, jawaban, waktu, dan analisis sesi ini tersimpan pada browser perangkat peserta. Gunakan fitur ekspor/pulihkan data untuk memindahkan riwayat ke perangkat lain.</div>
             <div class="result-actions result-actions-v3">
               <button class="primary-btn" id="review-btn">✦ Lihat kunci & pembahasan</button>
+              <button class="secondary-btn" id="back-packages-btn">← Pilih Paket / Beranda</button>
               <button class="secondary-btn" id="print-result-btn">Cetak / Simpan PDF</button>
               <button class="secondary-btn" id="history-result-btn">Riwayat nilai</button>
               <button class="secondary-btn" id="restart-btn">Ulangi tryout</button>
@@ -1158,6 +1261,7 @@
       saveAttempt();
       renderTest();
     });
+    document.getElementById('back-packages-btn')?.addEventListener('click', () => { reviewMode = false; renderWelcome(); });
     document.getElementById('print-result-btn')?.addEventListener('click', () => window.print());
     document.getElementById('history-result-btn')?.addEventListener('click', renderHistory);
     document.getElementById('restart-btn').addEventListener('click', () => {
@@ -1214,4 +1318,106 @@
 
   window.addEventListener('pagehide', () => { if (attempt && !attempt.finished) saveAttempt(); });
   void boot();
+
+  // --- Motion Graphics: Ambient Constellation Canvas, Confetti & Figural Lightbox ---
+  function initMotionCanvas() {
+    const canvas = document.getElementById('motion-bg-canvas');
+    if (!canvas || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+    let w = 0, h = 0, particles = [];
+    const resize = () => {
+      w = canvas.width = window.innerWidth;
+      h = canvas.height = window.innerHeight;
+      const count = Math.min(42, Math.max(16, Math.floor((w * h) / 38000)));
+      particles = Array.from({ length: count }, () => ({
+        x: Math.random() * w,
+        y: Math.random() * h,
+        vx: (Math.random() - 0.5) * 0.35,
+        vy: (Math.random() - 0.5) * 0.35,
+        r: Math.random() * 2 + 1
+      }));
+    };
+    resize();
+    window.addEventListener('resize', resize, { passive: true });
+    const step = () => {
+      ctx.clearRect(0, 0, w, h);
+      for (let i = 0; i < particles.length; i++) {
+        const p = particles[i];
+        p.x += p.vx; p.y += p.vy;
+        if (p.x < 0 || p.x > w) p.vx *= -1;
+        if (p.y < 0 || p.y > h) p.vy *= -1;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(37, 99, 235, 0.22)';
+        ctx.fill();
+        for (let j = i + 1; j < particles.length; j++) {
+          const q = particles[j];
+          const dx = p.x - q.x, dy = p.y - q.y;
+          const dist = Math.hypot(dx, dy);
+          if (dist < 130) {
+            ctx.beginPath();
+            ctx.moveTo(p.x, p.y);
+            ctx.lineTo(q.x, q.y);
+            ctx.strokeStyle = `rgba(37, 99, 235, ${(1 - dist / 130) * 0.11})`;
+            ctx.lineWidth = 1;
+            ctx.stroke();
+          }
+        }
+      }
+      requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+
+  function launchConfetti() {
+    const canvas = document.getElementById('confetti-canvas');
+    if (!canvas || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+    const colors = ['#2563eb', '#10b981', '#f59e0b', '#6366f1', '#ec4899'];
+    const bits = Array.from({ length: 85 }, () => ({
+      x: Math.random() * canvas.width,
+      y: -20 - Math.random() * 140,
+      vx: (Math.random() - 0.5) * 4.5,
+      vy: 2.5 + Math.random() * 4.5,
+      size: 6 + Math.random() * 6,
+      rot: Math.random() * Math.PI * 2,
+      vrot: (Math.random() - 0.5) * 0.2,
+      color: colors[Math.floor(Math.random() * colors.length)]
+    }));
+    let frame = 0;
+    const draw = () => {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      bits.forEach(b => {
+        b.x += b.vx; b.y += b.vy; b.vy += 0.06; b.rot += b.vrot;
+        ctx.save();
+        ctx.translate(b.x, b.y);
+        ctx.rotate(b.rot);
+        ctx.fillStyle = b.color;
+        ctx.fillRect(-b.size / 2, -b.size / 2, b.size, b.size * 0.6);
+        ctx.restore();
+      });
+      frame++;
+      if (frame < 150) requestAnimationFrame(draw);
+      else ctx.clearRect(0, 0, canvas.width, canvas.height);
+    };
+    requestAnimationFrame(draw);
+  }
+
+  document.addEventListener('click', (ev) => {
+    const img = ev.target?.closest?.('img[data-zoomable="true"]');
+    if (!img) return;
+    const overlay = document.createElement('div');
+    overlay.className = 'fig-lightbox';
+    overlay.innerHTML = `<div class="fig-lightbox-inner"><button type="button" class="fig-lightbox-close" aria-label="Tutup">✕</button><img src="${img.src}" alt="${escapeHTML(img.alt || 'Gambar soal')}"></div>`;
+    overlay.addEventListener('click', (e) => {
+      if (e.target === overlay || e.target.closest('.fig-lightbox-close')) overlay.remove();
+    });
+    document.body.appendChild(overlay);
+  });
+
+  initMotionCanvas();
 })();
